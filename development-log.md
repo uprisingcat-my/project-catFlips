@@ -10,3 +10,26 @@
                     - properly credit TVmaze
                     - information available in TVmaze page will have to be reffered multipe times while gradually improving the skills to use their api
                     - research so far points to the need of closing the skill gap in javascript (dynamic element generation/ dom manipulation etc.) and certain css techniques (especially card flipping). 
+
+## Activities
+    - created the project-catFlips repository (currently private) with a file structure decided appropriate.
+    - assignment descripton was reviewed again.
+    - tvmaze.com/api page was referred to broaden the awareness of what's to expect.
+
+## Prolems encountered
+    - the assignment requires certain technologies that need to be studied and properly understood before applying such as,
+            - javascript    
+                - dom manipulation
+                - fetch() etc.
+            - css
+                - flip card effect (optional)
+
+## Solutions and decisions
+    - from tomorrow on, The Odin Project is to be resumed from the project rock-paper-scissors and progress up to DOM manipulation in an attempt to close the necessary skill gap.
+    - after necessary techniques were undestood, a test site will be designed with api integration in the directory 'experiments/'.
+    - creating a simple working prototype of the page as soon as possible is decided to be the current objective.
+
+## Outcome
+    - git repository was created.
+    - a suitable development log template was established with a wip-log.
+    - established an initial understanding and a preliminary plan for now. 
