@@ -40,4 +40,8 @@
 ## 2026-11-06 10:52
 ## wip-log
     - [ ] 10:53 - odin project lesson 'clean code'.
-    - [ ] 12:56 - odin project lesson 'loops and arrays'
+    - [ ] 12:56 - odin project lesson 'loops and arrays'.
+    - [ ] 22:29 - completed till loops.
+
+## Outcome
+    - pogressed till loops.
