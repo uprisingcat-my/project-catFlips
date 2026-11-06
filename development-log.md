@@ -1,6 +1,6 @@
 # catFlips - Development Journal
 
-2026-11-05 16:41
+## 2026-11-05 16:41
 ## wip-log
     - [ ] 16:33 - created the repo project-catFlips
                 - created basic directories 
@@ -33,3 +33,11 @@
     - git repository was created.
     - a suitable development log template was established with a wip-log.
     - established an initial understanding and a preliminary plan for now. 
+
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-06 10:52
+## wip-log
+    - [ ] 10:53 - odin project lesson 'clean code'.
+    - [ ] 12:56 - odin project lesson 'loops and arrays'
