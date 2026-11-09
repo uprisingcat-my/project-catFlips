@@ -52,3 +52,6 @@
 ## wip-log
     - [ ] 09:05 - continue from loops - session-1-2hr
     - [ ] 14:41 - continue from array methods- session-2-2hr
+
+## Outcome
+    - completed loops/arrays theory part.
