@@ -44,4 +44,4 @@
     - [ ] 22:29 - completed till loops.
 
 ## Outcome
-    - pogressed till loops.
+    - made progress in self study session.
