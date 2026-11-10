@@ -61,3 +61,4 @@
 ## 2026-11-10 17:03
 ## wip-log
     - [ ] 17:03 - resume from array tutorials
+    - [ ] 19:49 - paused from 1st tutorial exercise to progress DOM manipulation
