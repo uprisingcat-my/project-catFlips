@@ -55,3 +55,9 @@
 
 ## Outcome
     - completed loops/arrays theory part.
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-10 17:03
+## wip-log
+    - [ ] 17:03 - resume from array tutorials
