@@ -62,3 +62,13 @@
 ## wip-log
     - [ ] 17:03 - resume from array tutorials
     - [ ] 19:49 - paused from 1st tutorial exercise to progress DOM manipulation
+    - [ ] 21:39 - progressed till first dom mini exercise
+
+## Prolems encountered
+    - Arrays & Loops lesson had some deep and detailed information for my current level. However, with the givenn deadline, starting the project as soon as possible seemed wise.
+
+## Solutions and decisions
+    - The arrays & loops lesson was gone through, but paused after doing the first tutorial to quicken the progress up to DOM manipulation.
+
+## Outcome
+    - Managed to progress until the first exercise of DOM manipulation.
