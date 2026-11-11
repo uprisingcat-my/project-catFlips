@@ -72,3 +72,7 @@
 
 ## Outcome
     - Managed to progress until the first exercise of DOM manipulation.
+
+## 2026-11-11 20:12
+## wip-log
+    - [ ] 20:12 - progress continue from first dom mini exercise
