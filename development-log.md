@@ -91,3 +91,7 @@
     - [ ] 14:53 - resume dom manipulation mini exercise.
     - [ ] 18:09 - progressed upto assignment.
     - [ ] 21:02 - progress assignment.
+    - [ ] 22:16 - assignment reading done upto event bubbling.
+
+## Outcome  
+    - progress the assignment of DOM manipulation.
