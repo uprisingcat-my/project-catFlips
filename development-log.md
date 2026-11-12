@@ -73,6 +73,8 @@
 ## Outcome
     - Managed to progress until the first exercise of DOM manipulation.
 
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
 ## 2026-11-11 20:12
 ## wip-log
     - [ ] 20:12 - progress continue from first dom mini exercise
@@ -81,3 +83,9 @@
 ## Outcome
     - further runderstood how js allow storing references to objects, functions, arrays in variables and learned doms are also objects. also learned that document.querySelector actually refer to dom objects letting them to be stored in variables if necessary.
     - learned innerHTML aren't inherently bad, but should be used responsibly not to create security vulnerablities.
+
+    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-12 14:47
+## wip-log
+    - - [ ] 14:53 - resume dom manipulation mini exercise.
