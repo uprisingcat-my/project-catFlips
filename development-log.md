@@ -88,4 +88,5 @@
 
 ## 2026-11-12 14:47
 ## wip-log
-    - - [ ] 14:53 - resume dom manipulation mini exercise.
+    - [ ] 14:53 - resume dom manipulation mini exercise.
+    - [ ] 18:09 - progressed upto assignment.
