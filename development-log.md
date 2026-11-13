@@ -102,3 +102,4 @@
 ## wip-log
     - [ ] 07:35 - progress assignment from the topic bubbling.
     - [ ] 09:59 - progressed upto event delegation.
+    - [ ] 14:57 - progress assignment from even delegation.
