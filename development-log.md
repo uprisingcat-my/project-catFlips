@@ -104,3 +104,7 @@
     - [ ] 09:59 - progressed upto event delegation.
     - [ ] 14:57 - progress assignment from even delegation.
     - [ ] 16:31 - progressed up to custom events.
+    - [ ] 22:13 - progressed upto assignment part 2.
+
+## Outcome
+    - progress the assignment of dom manipulation.
