@@ -101,4 +101,4 @@
 ## 2026-11-13 07:35
 ## wip-log
     - [ ] 07:35 - progress assignment from the topic bubbling.
-    
+    - [ ] 09:59 - progressed upto event delegation.
