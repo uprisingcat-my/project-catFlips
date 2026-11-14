@@ -116,4 +116,7 @@
     - [ ] 17:13 - progress through assignment part 2, dom manipulation.
     - [ ] 18:02 - progressed up to assignment part 3.
     - [ ] 18:44 - progress trough assignment part 3.
-    
+    - [ ] 23:34 - completed dom manipulation assignment with shopping list exercise.
+
+## Outcome
+    - complete dom manipulation assignment.
