@@ -108,3 +108,9 @@
 
 ## Outcome
     - progress the assignment of dom manipulation.
+
+    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-14 17:13
+## wip-log
+    - [ ] 17:13 - progress through assignment part 2, dom manipulation.
