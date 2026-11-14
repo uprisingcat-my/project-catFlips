@@ -114,3 +114,4 @@
 ## 2026-11-14 17:13
 ## wip-log
     - [ ] 17:13 - progress through assignment part 2, dom manipulation.
+    - [ ] 18:02 - progressed up to assignment part 3.
