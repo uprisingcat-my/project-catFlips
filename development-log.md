@@ -126,3 +126,4 @@
 ## 2026-11-15 09:21
 ## wip-log
     - [ ] 09:21 - progress JSON and parsing.
+    - [ ] 14:53 - progressed JSON upto exercise + completed object basics reading.
