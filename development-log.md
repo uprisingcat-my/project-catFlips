@@ -130,3 +130,4 @@
     - [ ] 16:50 - progress JSON through mdn exercise.
     - [ ] 19:58 - progress upto stringify().
     - [ ] 20:46 - progress through stringify().
+    - [ ] 21:12 - completed stringify().
