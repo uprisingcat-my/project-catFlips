@@ -129,3 +129,4 @@
     - [ ] 14:53 - progressed JSON upto exercise + completed object basics reading.
     - [ ] 16:50 - progress JSON through mdn exercise.
     - [ ] 19:58 - progress upto stringify().
+    - [ ] 20:46 - progress through stringify().
