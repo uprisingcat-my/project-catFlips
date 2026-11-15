@@ -127,3 +127,4 @@
 ## wip-log
     - [ ] 09:21 - progress JSON and parsing.
     - [ ] 14:53 - progressed JSON upto exercise + completed object basics reading.
+    - [ ] 16:50 - progress JSON through mdn exercise.
