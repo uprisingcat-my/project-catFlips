@@ -131,3 +131,4 @@
     - [ ] 19:58 - progress upto stringify().
     - [ ] 20:46 - progress through stringify().
     - [ ] 21:12 - completed stringify().
+    - [ ] 21:15 - start asynchronous code lesson.
