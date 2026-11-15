@@ -120,3 +120,9 @@
 
 ## Outcome
     - complete dom manipulation assignment.
+
+    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-15 09:21
+## wip-log
+    - [ ] 09:21 - progress JSON and parsing.
