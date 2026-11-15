@@ -132,3 +132,7 @@
     - [ ] 20:46 - progress through stringify().
     - [ ] 21:12 - completed stringify().
     - [ ] 21:15 - start asynchronous code lesson.
+    - [ ] 22:02 - progressed through first reading material.
+
+## Outcome
+    - Progressed upto asynchronous functions.
