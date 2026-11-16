@@ -149,3 +149,11 @@
     - [ ] 17:33 - progress through lesson - working with API.
     - [ ] 19:10 - progressed through assignment - working with API leaving out #adding-a-searchbox and #adding-a-catch to manage errors.
     - [ ] 19:18 - progress through lesson - async and await.
+    - [ ] 20:08 - using async/await seems more comprehensive and comfortable so far.
+    - [ ] 21:06 - progressed an adaquate amount to commence the project.
+
+## Solutions and decisions
+    - Decided to pregress building the project since the current skill gap is manageable and seems adaquate for the assignment.
+
+## Outcome
+    - Completed just enough lessons to close the skill gap and progress with the prject building.
