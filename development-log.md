@@ -136,3 +136,9 @@
 
 ## Outcome
     - Progressed upto asynchronous functions.
+
+        <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-16 10:41
+## wip-log
+    - [ ] 10:41 - progress through second reading material - JS promise API.
