@@ -146,3 +146,4 @@
     - [ ] 14:28 - progressed upto last reading material.
     - [ ] 15:25 - progress through last reading material.
     - [ ] 16:17 - show circle exercise has translations which could be useful in the UI design, left it for further analysis when studying translations.
+    - [ ] 17:33 - progress through lesson - working with API.
