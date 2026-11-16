@@ -144,3 +144,4 @@
     - [ ] 10:41 - progress through second reading material - JS promise API.
     - [ ] 12:25 - promises seem to need a deep analysis.
     - [ ] 14:28 - progressed upto last reading material.
+    - [ ] 15:25 - progress through last reading material.
