@@ -147,3 +147,5 @@
     - [ ] 15:25 - progress through last reading material.
     - [ ] 16:17 - show circle exercise has translations which could be useful in the UI design, left it for further analysis when studying translations.
     - [ ] 17:33 - progress through lesson - working with API.
+    - [ ] 19:10 - progressed through assignment - working with API leaving out #adding-a-searchbox and #adding-a-catch to manage errors.
+    - [ ] 19:18 - progress through lesson - async and await.
