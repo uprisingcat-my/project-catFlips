@@ -162,4 +162,48 @@
 
 ## 2026-11-17 16:30
 ## wip-log
-    - [ ] 16:30 - struture planning and wireframe design.
+    - [ ] 16:30 - start struture planning and wireframe design.
+    - [ ] 17:13 - according to assignment,
+                primary objectives:
+                    - allow user to search TV shows.
+                    - retrieve related results and show related information using an appropriate design.
+                            - what information is required in the display layout is not explicitly mentioned. Therefore,       
+                                - name,
+                                - poster image/s,
+                                - rating,
+                                - genre,
+                                - summary
+                                - premiered
+                                - status
+                                - runtime
+                                - network.name
+                                - actors (using id)
+                                are decided to be in the primary design.
+
+                secondary objectives:
+                    - add the functionality to search artists.
+                    - add more information to the display layout.
+                    - search suggestions
+                    - sorting by name/rating
+                    - filter by (genre, etc)
+                    - pagination
+    - [ ] 19:32 - after refering to TVmaze.com site to see how they handle information display, it's decided to add the *show name* and *air dates* under the poster of search result. 
+    - [ ] 19:38 - creating one homepage and using separate pages for search results and show information seems like the standard approach.
+    - [ ] 20:05 - simple-cute homepage with just the logo, searchbox.
+    - [ ] 20:57 - behind searchbox a bit transparent image of a cat watching tv, could make it a slide show.
+    - [ ] 21:03 - or cat is on the left and the right side is dark with the search box, and in the responsive design-mobile version the box wrap to bottom of the image.
+    - [ ] 21:05 - immediately below is an expandable invisible/almost invisible div that will expand to show search results giving preventing the hassle of loading another page.
+    - [ ] 21:06 - so only detailed info would take us to another page.
+    - [ ] 21:07 - a header and footer will be present and the cat with searchbox and the div-trick will be sandwiched beteen them.
+    - [ ] 21:08 - if loading another page changed the header/footer and catSearch section it would look less cooler that way, so the expanded div section should have a fixed length and the after the expansion and after expansion everythng on the page should have a fixed layout that would remain unchanged when moving to details page.
+    - [ ] 21:11 - to do so, pagination would be necessary to get all the search hits inside the expandable div(exDiv). page navigation bar could be dynamically generated.
+    - [ ] 21:16 - however the exDIv of the mobile interface would be lengthy. unless the exDiv made scrollabble, keeping the exact lenght to navigate to the next page would make it look weird.
+    - [ ] 21:19 - creating a popup-like element to display the clicked title would fix this issue and should be investigated. doing so would spare the effort of making a separate page. 
+    - [ ] 21:41 - learning about how to make a basic modal seems sufficinet to implement this technique.
+
+## Solutions and decisions
+    - design strategy was chosen to be a single page, expandable div for results and a pop modal for details making it a single page web site. it was to avoid the layout change of loading a new page less awkward.
+    - decided to learn basic modal techniques when it is needed and proceed with the page design from next session.
+
+## Outcome
+    - a design approach and a structure was decided.
