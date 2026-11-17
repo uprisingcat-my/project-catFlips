@@ -157,3 +157,9 @@
 
 ## Outcome
     - Completed just enough lessons to close the skill gap and progress with the prject building.
+
+    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-17 16:30
+## wip-log
+    - [ ] 16:30 - struture planning and wireframe design.
