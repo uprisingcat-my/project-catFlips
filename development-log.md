@@ -213,3 +213,8 @@
 ## 2026-11-18 20:31
 ## wip-log
     - [ ] 20:32 - basic wireframe was created using excalidraw.
+    - [ ] 21:01 - discovered that position:sticky could be used in css to make the header stay pinned to top.
+    - [ ] 21:11 - add proper naming for the wireframe.
+
+## Outcome
+    - designed basic wireframes for basic functionality and discovered the position: property.
