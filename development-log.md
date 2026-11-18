@@ -207,3 +207,9 @@
 
 ## Outcome
     - a design approach and a structure was decided.
+
+    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-18 20:31
+## wip-log
+    - [ ] 20:32 - basic wireframe was created using excalidraw.
