@@ -20,5 +20,21 @@ header, footer {
 }
 
 #display-section {
+    box-sizing: border-box;
     height: 50vh;
+    padding: 5vh;
+
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#card {
+    flex-direction: column;
+    text-align: center;
+}
+
+#image-placeholder {
+    height: 295px;
+    width: 210px;
+    background-color: brown;
 }
