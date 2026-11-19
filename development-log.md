@@ -225,4 +225,8 @@
 ## wip-log
     - [ ] 13:31 - commence html dev.
     - [ ] 14:40 - created basic skeleton, some menu/links are yet to be decided.
-    - [ ] 19:07 - pregress pageDesign.
+    - [ ] 19:07 - progress pageDesign.
+    - [ ] 22:22 - progressed design stage upto dummy gen of results.
+
+## Outcome
+    - progressed design stage with skeleton design and basic css tyiling and dummy gen of results using js.
