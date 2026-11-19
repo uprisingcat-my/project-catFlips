@@ -1,0 +1,24 @@
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+header, footer {
+    background-color: rgb(121, 240, 192);
+    height: 10vh;
+    margin: 0;
+}
+
+#hero-section {
+    height: 30vh;
+    background-color: black;
+
+    background-image:url(../imgs/23786.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+#display-section {
+    height: 50vh;
+}
