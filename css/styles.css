@@ -26,9 +26,10 @@ header, footer {
 
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
 }
 
-#card {
+/* #card {
     display: flex;
     flex-direction: column;
     text-align: center;
@@ -38,4 +39,4 @@ header, footer {
     height: 295px;
     width: 210px;
     background-color: brown;
-}
+} */
