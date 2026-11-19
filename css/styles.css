@@ -21,8 +21,10 @@ header, footer {
 
 #display-section {
     box-sizing: border-box;
-    height: 50vh;
+    max-height: 50vh;
     padding: 5vh;
+    overflow-y: auto;
+    overflow-x: hidden;
 
     display: flex;
     flex-wrap: wrap;
