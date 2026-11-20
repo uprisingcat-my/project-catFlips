@@ -32,7 +32,7 @@ function displayCards(payload) {
     const demoAirTime = document.createElement("div");
 
     demoCard.setAttribute("style", "display:flex; flex-direction:column; text-align:center; margin:20px; background-color:black;");
-    demoImg.src=payload[i].show.image.medium; //some doesnt have images
+    demoImg.src=payload[i].show.image.medium; //some doesnt have images-add try/catch
     demoImg.setAttribute("style", "height:295px; width:210px; background-color:#4258D5;");
     demoName.textContent="############";
     demoName.style.color="white";
