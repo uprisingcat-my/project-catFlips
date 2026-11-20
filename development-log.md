@@ -236,3 +236,9 @@
 ## 2026-11-20 09:30
 ## wip-log
     - [ ] 09:30 - progress pageDesign.
+    - [ ] 10:17 - decided to use the values of border radius on button and textbox to get a pill shape and to import a svg button of a magifying glass.
+    - [ ] 10:23 - vh/viewport-relative unit seems like a bad idea since resizing the window makes things look ugly.
+    - [ ] 10:42 - hero section and the header could be merged to achieve a better look and the specific cosmetics will be explored later.
+    - [ ] 11:36 - for now added a replacement image an it's already looking decent.
+    - [ ] 12:14 - fine tuning looks appear to take time, implementing js and modal should take priority at this point.
+    - [ ] 12:25 - gradual transition to black seems already quite good but need more details and tweaking.
