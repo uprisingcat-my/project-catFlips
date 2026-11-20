@@ -243,3 +243,14 @@
     - [ ] 12:14 - fine tuning looks appear to take time, implementing js and modal should take priority at this point.
     - [ ] 12:25 - gradual transition to black seems already quite good but need more details and tweaking.
     - [ ] 15:41 - basic api integration.
+    - [ ] 16:37 - adding reusable functions for fetching data, displaying data would be better if later filters and search by actors are to be added.
+    - [ ] 16:40 - also having a function to manage displaying data might help with pagination.
+    - [ ] 19:11 - TVmaze api only displays 10 results.
+            - current options are learning how to host my own database after downloading tvmaze data.
+                    -might include.
+                        - postgres
+                        - meilisearch for fuzzy search handling
+                        - python to design api and automate DB download
+            - change the api to something like TMDB which I still would not be able to hide api-token since this is only front end.
+            - go with TVmaze and submit as it is.
+    - [ ] 19:16 - hosting a local DB would give more freedom and experience, however to complete the assignment, it is decided to first design using just tvmaze, polish the page, prepare for the final exams and attempt the localDB if time permits.
