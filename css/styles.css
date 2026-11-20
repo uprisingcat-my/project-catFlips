@@ -5,7 +5,7 @@ body {
 }
 
 header, footer {
-    background-color: rgb(121, 240, 192);
+    background-color: #0B0B1B;
     height: 10vh;
     margin: 0;
 }
@@ -18,7 +18,7 @@ header, footer {
 }
 
 #image-section {
-    background-image:url(../imgs/place-holder-hero.jpg);
+    background-image:url(../imgs/hero-suggestion.png);
     background-size: contain;
     background-repeat: no-repeat;
 
