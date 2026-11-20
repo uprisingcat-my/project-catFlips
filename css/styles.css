@@ -15,6 +15,7 @@ header, footer {
     background-color: black;
 
     display: flex;
+    flex-wrap: wrap;
 }
 
 #image-section {
@@ -23,28 +24,30 @@ header, footer {
     background-repeat: no-repeat;
 
     height: 100%;
-    width: 50%;
+    width: 500px;
 }
 
 #search-section {
     display: flex;
-    width: 50%;
+    width: 500px;
+    flex-grow: 0;
+    flex-shrink: 1;
     flex-direction: row;
     align-items: center;
     justify-content: center;
 }
 
 #search-box {
-    font-size: 24px;
-    padding: 8px;
-    border-radius: 24px 0 0 24px;
+    font-size: 20px;
+    padding: 12px 28px;
+    border-radius: 9999px 0 0 9999px;
     border: 0;
 }
 
 #search-button {
-    font-size: 24px;
-    padding: 8px;
-    border-radius: 0 24px 24px 0;
+    font-size: 20px;
+    padding: 12px;
+    border-radius: 0 9999px 9999px 0;
     border: 0;
     cursor: pointer;
 }
@@ -59,6 +62,7 @@ header, footer {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+    background: url(../imgs/display-exp-img.png);
 }
 
 /* #card {
