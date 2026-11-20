@@ -254,3 +254,4 @@
             - change the api to something like TMDB which I still would not be able to hide api-token since this is only front end.
             - go with TVmaze and submit as it is.
     - [ ] 19:16 - hosting a local DB would give more freedom and experience, however to complete the assignment, it is decided to first design using just tvmaze, polish the page, prepare for the final exams and attempt the localDB if time permits.
+    - [ ] 19:28 - lecturer was informed with relevant forum links stating the issue of TVmaze api and admin admitting it is a design constraint.
