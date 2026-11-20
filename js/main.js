@@ -25,14 +25,21 @@ function displayCards(payload) {
     displaySection.replaceChildren();
     let i=0;
     while (i<payload.length) {
-        console.log(i);
     const demoCard = document.createElement("div");
     const demoImg = document.createElement("img");
     const demoName = document.createElement("div");
     const demoAirTime = document.createElement("div");
 
-    demoCard.setAttribute("style", "display:flex; flex-direction:column; text-align:center; margin:20px; background-color:black;");
-    demoImg.src=payload[i].show.image.medium; //some doesnt have images-add try/catch
+    demoCard.setAttribute("style", "display:flex; flex-direction:column; text-align:center; margin:20px; background-color:black; color:white;");
+    demoImg.style.maxWidth="210px;"
+    if(payload[i]?.show?.image?.medium!=null) {
+    demoImg.src=payload[i].show.image.medium;
+    } else {
+        // const imagePlaceholder = document.createElement("div");
+        // imagePlaceholder.setAttribute("style", "max-width:210px; max-height:295px; background-color:black; text-align:center;");
+        // imagePlaceholder.textContent="no image available";
+        // demoImg.replaceWith(imagePlaceholder);        
+    }
     demoImg.setAttribute("style", "height:295px; width:210px; background-color:#4258D5;");
     demoName.textContent="############";
     demoName.style.color="white";
