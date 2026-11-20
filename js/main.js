@@ -1,29 +1,38 @@
 const searchButton = document.querySelector("#search-button");
 const searchBox = document.querySelector("#search-box");
-searchButton.addEventListener("click",(event)=>{
+searchButton.addEventListener("click",async (event)=>{
     event.preventDefault();
     //remember to clear searchbox
     const url = `https://api.tvmaze.com/search/shows?q=${searchBox.value}`;
-    
-    
+    console.log(url);
+    // const data = await fetchData(url);
+    // displayCards(data);
+    // displayCards(await(async()=>{
+    //     return await fetchData(url);
+    // })()); or
+    displayCards(await fetchData(url));
 });
 
 async function fetchData(link) {
     const response = await fetch(link);
     const data = await response.json();
+    // console.log(data[data.length-1]);
     return data;    
 }
 
-function displayCards() {
+function displayCards(payload) {
     const displaySection = document.querySelector("#display-section");
+    displaySection.replaceChildren();
     let i=0;
-    while (i<20) {
+    while (i<payload.length) {
+        console.log(i);
     const demoCard = document.createElement("div");
-    const demoImg = document.createElement("div");
+    const demoImg = document.createElement("img");
     const demoName = document.createElement("div");
     const demoAirTime = document.createElement("div");
 
-    demoCard.setAttribute("style", "display:flex; flex-direction:column; text-align:center; margin:20px;");
+    demoCard.setAttribute("style", "display:flex; flex-direction:column; text-align:center; margin:20px; background-color:black;");
+    demoImg.src=payload[i].show.image.medium; //some doesnt have images
     demoImg.setAttribute("style", "height:295px; width:210px; background-color:#4258D5;");
     demoName.textContent="############";
     demoName.style.color="white";
