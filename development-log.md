@@ -242,3 +242,4 @@
     - [ ] 11:36 - for now added a replacement image an it's already looking decent.
     - [ ] 12:14 - fine tuning looks appear to take time, implementing js and modal should take priority at this point.
     - [ ] 12:25 - gradual transition to black seems already quite good but need more details and tweaking.
+    - [ ] 15:41 - basic api integration.
