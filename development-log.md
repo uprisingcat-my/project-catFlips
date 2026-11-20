@@ -257,3 +257,12 @@
     - [ ] 19:28 - lecturer was informed with relevant forum links stating the issue of TVmaze api and admin admitting it is a design constraint.
     - [ ] 19:44 - card names, airdates, query by artists, modals are yet to be implemented.
     - [ ] 21:02 - attempt to add a try catch to handle missing images.
+    - [ ] 21:31 - try/catch is not necessasry, optional chaining (?.) and fallbacks (??.) paired with an if function is sufficient.
+    - [ ] 22:12 - fallback of images failing to load has to be handled.
+
+
+
+
+
+
+
