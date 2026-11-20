@@ -14,9 +14,36 @@ header, footer {
     height: 30vh;
     background-color: black;
 
+    display: flex;
+}
+
+#image-section {
     background-image:url(../imgs/place-holder-hero.jpg);
     background-size: contain;
     background-repeat: no-repeat;
+
+    height: 100%;
+    width: 50%;
+}
+
+#search-section {
+    display: flex;
+    width: 50%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+#search-box {
+    font-size: 24px;
+    padding: 8px;
+    border-radius: 24px 0 0 24px;
+}
+
+#search-button {
+    font-size: 24px;
+    padding: 8px;
+    border-radius: 0 24px 24px 0;
 }
 
 #display-section {
