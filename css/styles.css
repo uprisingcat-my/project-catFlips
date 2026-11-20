@@ -15,7 +15,6 @@ header, footer {
     background-color: black;
 
     display: flex;
-    flex-wrap: wrap;
 }
 
 #image-section {
@@ -62,7 +61,8 @@ header, footer {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    background: url(../imgs/display-exp-img.png);
+    /* background: url(../imgs/display-exp-img.png); */
+    background-color: gray;
 }
 
 /* #card {
