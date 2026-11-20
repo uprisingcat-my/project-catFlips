@@ -11,7 +11,7 @@ header, footer {
 }
 
 #hero-section {
-    height: 30vh;
+    height: 300px;
     background-color: black;
 
     display: flex;
@@ -23,12 +23,12 @@ header, footer {
     background-repeat: no-repeat;
 
     height: 100%;
-    width: 500px;
+    min-width: 550px;
 }
 
 #search-section {
     display: flex;
-    width: 500px;
+    width: 300px;
     flex-grow: 0;
     flex-shrink: 1;
     flex-direction: row;
