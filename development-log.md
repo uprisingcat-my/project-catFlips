@@ -230,3 +230,9 @@
 
 ## Outcome
     - progressed design stage with skeleton design and basic css tyiling and dummy gen of results using js.
+
+    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-20 09:30
+## wip-log
+    - [ ] 09:30 - progress pageDesign.
