@@ -107,7 +107,7 @@ function displayPeople (payload) {
         flex: 0 0 210px;
     `;  // lengthy names stretches the card vertically, a fix is needed
     if(payload[i]?.person?.image?.medium!=null) {
-    demoImg.src=payload[i].show.image.medium;
+    demoImg.src=payload[i].person.image.medium;
     demoCard.appendChild(demoImg);
     } else {
         const imagePlaceholder = document.createElement("div");
