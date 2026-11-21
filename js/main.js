@@ -40,7 +40,7 @@ function displayCards(payload) {
         background-color:black; 
         color:white;
         flex: 0 0 210px;
-    `;
+    `;  // lengthy names stretches the card vertically, a fix is needed
     if(payload[i]?.show?.image?.medium!=null) {
     demoImg.src=payload[i].show.image.medium;
     demoCard.appendChild(demoImg);
