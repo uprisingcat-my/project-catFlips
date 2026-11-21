@@ -284,7 +284,14 @@
             - when provided with a string like "code l" no results were produced.
             - when provided with the string "code lyoo", 2 results were displayed related to "code lyoko" euro-anime.
             - the idea is if all the TVmaze name catalog could be locally downloaded (just names), there is a potential to build a search suggetion, auto complete system to mitigate the downside of only 10 results per query restriction of the api, providing the chance for the user to do more accurate searches with comparing the suggested results, plus caching only the names of the shows might not be as heavy as creating a local DB with all show info.
-
+    - [ ] 14:33 - attempt at adding titles and airdates.
+    - [ ] 15:01 - successfully implemented and made the code segment more readable.
+    - [ ] 15:01 - noticed that certain names/i.e certain anime names ofc, are quite lengthy and can stretch the card vertically to fit in. adding a comment in js so the behavior will not be overlooked.
+    - [ ] 15:05 - attempt at adding actor searches.
+    - [ ] 15:09 - implementing actor search could be done in the same page with the same search box using a toggle method or could send the user to a seperate page for searching actors.
+    - [ ] 15:10 - for either implementation, a function to fetch actor data is neceessary and will use current display and search tools for testing the js code.
+    - [ ] 15:38 - made a working dummy code to generate actor search results.
+    - [ ] 15:38 - it is worh consider pushing image less results to back.
 
 
 
