@@ -260,6 +260,21 @@
     - [ ] 21:31 - try/catch is not necessasry, optional chaining (?.) and fallbacks (??.) paired with an if function is sufficient.
     - [ ] 22:12 - fallback of images failing to load has to be handled.
 
+## Solutions and decisions
+    - decided to make a pill shaped searchbox and use border-radius value to achieve that.
+    - viewport relative units seem to work against the design needs since resizing the browser window tends to shrink some elements. Therefore px units will be reconsidered.
+    - merging hero section and header will be tested later.
+    - since TVmaze only give max number of 10 results, pagination will not be focused yet.
+    - local db will only be considered after finishinng the project only using tvmaze api and preparing for other tasks.
+
+## Outcome
+    - designed the page to have minial amount of functionality expected.
+
+    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+
+
+
 
 
 
