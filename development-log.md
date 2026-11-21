@@ -277,7 +277,13 @@
     - [ ] 10:50 - solving missing image issue.
     - [ ] 11:30 - session was immiediately paused and will be resumed at 12pm.
     - [ ] 12:39 - session resume.
-
+    - [ ] 13:02 - using element.style.cssText=`praperty:value;
+    ...
+    `; seems more convenient over .setAttribute for multiple css styling in js.
+    - [ ] 13:59 - noticed an interesting behavior of search api.
+            - when provided with a string like "code l" no results were produced.
+            - when provided with the string "code lyoo", 2 results were displayed related to "code lyoko" euro-anime.
+            - the idea is if all the TVmaze name catalog could be locally downloaded (just names), there is a potential to build a search suggetion, auto complete system to mitigate the downside of only 10 results per query restriction of the api, providing the chance for the user to do more accurate searches with comparing the suggested results, plus caching only the names of the shows might not be as heavy as creating a local DB with all show info.
 
 
 
