@@ -64,7 +64,13 @@ function displayCards(payload) {
     // demoImg.setAttribute("style", "height:295px; width:210px;");
     demoName.textContent=payload[i].show.name;
     demoName.style.color="white";
-    demoAirTime.textContent=`(${payload[i].show.premiered.slice(0,4)} - ${payload[i].show.ended===null?"NOW":payload[i].show.ended.slice(0,4)})`;
+    demoAirTime.textContent=`(${
+        payload[i].show.premiered.slice(0,4)
+    } - ${
+        payload[i].show.ended===null
+        ?"NOW"
+        :payload[i].show.ended.slice(0,4)
+    })`;
     demoAirTime.style.color="white";
 
     // demoCard.appendChild(demoImg); - moved inside image check if
