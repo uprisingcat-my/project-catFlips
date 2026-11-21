@@ -11,27 +11,25 @@ header, footer {
 }
 
 #hero-section {
-    height: 300px;
+    height: 640px;
     background-color: black;
 
     display: flex;
-}
+    /* flex-wrap: wrap; */
 
-#image-section {
-    background-image:url(../imgs/hero-suggestion-v1.2.png);
+    background-image:url(../imgs/hero-suggestion-v1.3.png);
     background-size: contain;
     background-repeat: no-repeat;
 
     height: 100%;
-    min-width: 550px;
+    flex: 0 0 720px;
 }
 
 #search-section {
     display: flex;
-    width: 300px;
-    flex-grow: 0;
-    flex-shrink: 1;
-    flex-direction: row;
+    /* width: 300px; */
+    flex-grow: 1;
+    flex-shrink: 0;
     align-items: center;
     justify-content: center;
 }
@@ -66,7 +64,7 @@ form {
     flex-wrap: wrap;
     justify-content: center;
     /* background: url(../imgs/display-exp-img.png); */
-    background-color: gray;
+    background-color:#0B0B1B;
 }
 
 /* #card {
