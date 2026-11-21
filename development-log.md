@@ -292,6 +292,9 @@
     - [ ] 15:10 - for either implementation, a function to fetch actor data is neceessary and will use current display and search tools for testing the js code.
     - [ ] 15:38 - made a working dummy code to generate actor search results.
     - [ ] 15:38 - it is worh consider pushing image less results to back.
+    - [ ] 18:35 - shows/actors toggle is still being decided. expects to utilize ClassList.add and remove or toggle.
+    - [ ] 20:13 - to decide the switching method, design had to look better, thus altered the design a bit.
+    - [ ] 20:17 - for now, display-section color changed into header,footer colr which were sampled from hero image.
 
 
 
