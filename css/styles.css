@@ -27,6 +27,7 @@ header, footer {
 #search-section {
     display: flex;
     flex: 1 1 300px;
+    /* check */
     align-items: center;
     justify-content: center;
 }
@@ -40,7 +41,8 @@ form {
     padding: 12px 28px;
     border-radius: 9999px 0 0 9999px;
     border: 0;
-}
+} 
+/* add width and try */
 
 #search-button {
     font-size: 20px;
