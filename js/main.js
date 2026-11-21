@@ -23,6 +23,7 @@ async function fetchData(link) {
 function displayCards(payload) {
     const displaySection = document.querySelector("#display-section");
     displaySection.replaceChildren();
+    // console.log(payload);
     let i=0;
     while (i<payload.length) {
     const demoCard = document.createElement("div");
@@ -30,29 +31,50 @@ function displayCards(payload) {
     const demoName = document.createElement("div");
     const demoAirTime = document.createElement("div");
 
-    demoCard.setAttribute("style", "display:flex; flex-direction:column; text-align:center; margin:20px; background-color:black; color:white;");
-    demoImg.style.maxWidth="210px;"
+    // demoCard.setAttribute( "style", "display:flex; flex-direction:column; text-align:center; margin:20px; background-color:black; color:white;min-width:210px;");
+    demoCard.style.cssText = `
+        display:flex; 
+        flex-direction:column; 
+        text-align:center; 
+        margin:20px; 
+        background-color:black; 
+        color:white;
+        flex: 0 0 210px;
+    `;
     if(payload[i]?.show?.image?.medium!=null) {
     demoImg.src=payload[i].show.image.medium;
+    demoCard.appendChild(demoImg);
     } else {
-        // const imagePlaceholder = document.createElement("div");
-        // imagePlaceholder.setAttribute("style", "max-width:210px; max-height:295px; background-color:black; text-align:center;");
-        // imagePlaceholder.textContent="no image available";
-        // demoImg.replaceWith(imagePlaceholder);        
+        const imagePlaceholder = document.createElement("div");
+        // imagePlaceholder.setAttribute("style", "min-width:210px; min-height:295px; color:white;background-color:black; text-align:center;");
+        imagePlaceholder.style.cssText = `
+            min-width:210px; 
+            min-height:295px; 
+            color:white;
+            background-color:black; 
+            font-size:36px;
+            
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        `;
+        imagePlaceholder.textContent="no image available :(";
+        demoCard.appendChild(imagePlaceholder);        
     }
-    demoImg.setAttribute("style", "height:295px; width:210px; background-color:#4258D5;");
-    demoName.textContent="############";
+    // demoImg.setAttribute("style", "height:295px; width:210px;");
+    demoName.textContent=payload[i].show.name;
     demoName.style.color="white";
-    demoAirTime.textContent="(#### - ####)";
+    demoAirTime.textContent=`(${payload[i].show.premiered.slice(0,4)} - ${payload[i].show.ended===null?"NOW":payload[i].show.ended.slice(0,4)})`;
     demoAirTime.style.color="white";
 
-    demoCard.appendChild(demoImg);
+    // demoCard.appendChild(demoImg); - moved inside image check if
     demoCard.appendChild(demoName);
     demoCard.appendChild(demoAirTime);
     displaySection.appendChild(demoCard);
 
     i++;
     }
+    if (i===0) console.log('no results la, try something else');
 }
 
 // displayCards();
