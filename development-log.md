@@ -272,7 +272,9 @@
 
     <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
-
+## 2026-11-21 10:50
+## wip-log
+    - [ ] 10:50 - solving missing image issue.
 
 
 
