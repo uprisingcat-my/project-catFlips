@@ -15,21 +15,18 @@ header, footer {
     background-color: black;
 
     display: flex;
-    /* flex-wrap: wrap; */
 
     background-image:url(../imgs/hero-suggestion-v1.3.png);
     background-size: contain;
     background-repeat: no-repeat;
 
-    height: 100%;
-    flex: 0 0 720px;
+    flex: 1 1 720px;
 }
+
 
 #search-section {
     display: flex;
-    /* width: 300px; */
-    flex-grow: 1;
-    flex-shrink: 0;
+    flex: 1 1 300px;
     align-items: center;
     justify-content: center;
 }
@@ -63,18 +60,5 @@ form {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    /* background: url(../imgs/display-exp-img.png); */
     background-color:#0B0B1B;
 }
-
-/* #card {
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-}
-
-#image-placeholder {
-    height: 295px;
-    width: 210px;
-    background-color: brown;
-} */
