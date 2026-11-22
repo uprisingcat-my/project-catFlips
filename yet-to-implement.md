@@ -17,3 +17,4 @@
     - scroll up button to move up to search box and remove display scroll/overflow-y.
     - remove searchbox border-highlight.
     - pseudo-classes to highlight buttons of nav.
+    - implement fetch error handling.
