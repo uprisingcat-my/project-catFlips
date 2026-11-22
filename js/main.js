@@ -1,7 +1,7 @@
 const searchButton = document.querySelector("#search-button");
 const searchBox = document.querySelector("#search-box");
-const toggleShows = document.querySelector("#toggle-shows");
-const togglePeople = document.querySelector("#toggle-people");
+const toggleShows = document.querySelector(".toggle-shows");
+const togglePeople = document.querySelector(".toggle-people");
 
 toggleShows.addEventListener("click",(event)=>{
     event.preventDefault();
