@@ -1,5 +1,20 @@
 const searchButton = document.querySelector("#search-button");
 const searchBox = document.querySelector("#search-box");
+const toggleShows = document.querySelector("#toggle-shows");
+const togglePeople = document.querySelector("#toggle-people");
+
+toggleShows.addEventListener("click",(event)=>{
+    event.preventDefault();
+    toggleShows.classList.add("selected");
+    togglePeople.classList.remove("selected");
+});
+
+togglePeople.addEventListener("click",(event)=>{
+    event.preventDefault();
+    togglePeople.classList.add("selected");
+    toggleShows.classList.remove("selected");
+});
+
 searchButton.addEventListener("click",async (event)=>{
     event.preventDefault();
     //remember to clear searchbox
