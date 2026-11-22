@@ -301,7 +301,10 @@
 ## 2026-11-22 11:32
 ## wip-log
     - [ ] 11:32 - attempt at fixing design.
-
+    - [ ] 14:20 - decided to use header bottons shows-people to display full catalog with pagination later while the shows-people buttons under search box to switch search mode.
+    - [ ] 14:24 - setteld for radio buttons for search options.
+    - [ ] 15:24 - decided on toggle shows/people styles.
+    - [ ] 16:11 - implemented toggle switch successfully.
 
 
 
