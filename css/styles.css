@@ -46,7 +46,7 @@ header, footer {
     justify-content: center;
 }
 
-#toggle-shows,#toggle-people {
+.toggle-shows,.toggle-people {
     box-sizing: border-box;
     width: 150px;
     padding: 8px 36px;
@@ -62,6 +62,11 @@ header, footer {
 label {
     color: white;
     font-size: 24px;
+}
+
+.selected {
+    border-bottom: solid white;
+    font-weight: 900;
 }
 
 @media (max-width:700px) {
