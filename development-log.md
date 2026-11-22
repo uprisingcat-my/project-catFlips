@@ -306,6 +306,8 @@
     - [ ] 15:24 - decided on toggle shows/people styles.
     - [ ] 16:11 - implemented toggle switch successfully.
     - [ ] 17:52 - it is better to add a large text displaying which toggle option is chosen, above the search box.
+    - [ ] 18:20 - refering to dialog modals.
+    - [ ] 19:40 - in the middle of mdn modal/non-modal dialog reading.
 
 
 
