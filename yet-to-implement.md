@@ -15,3 +15,4 @@
     - stretch the search box a little when resizing.
     - resize the card for small screens so more than one show result will be shown per a row in display section.
     - scroll up button to move up to search box and remove display scroll/overflow-y.
+    - remove searchbox border-highlight.
