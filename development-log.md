@@ -309,6 +309,12 @@
     - [ ] 18:20 - refering to dialog modals.
     - [ ] 19:40 - in the middle of mdn modal/non-modal dialog reading.
     - [ ] 21:08 - resume mdn modal study.
+    - [ ] 21:57 - went through a simple modal tutorial which covered most necessary techniques for the assignment.
+## Outcome
+    - toggle buttons were resolved.
+    - covered enough modals to be applied in next session.
+    - list down the features to be added to track them properly.
+    - design was made more sophisticated.
 
 
 
