@@ -6,34 +6,49 @@ body {
 
 header, footer {
     background-color: #0B0B1B;
-    height: 10vh;
+    height: 100px;
     margin: 0;
 }
-
+/* height unit change */
 #hero-section {
-    height: 640px;
+    max-height: 640px;
     background-color: black;
 
     display: flex;
 
-    background-image:url(../imgs/hero-suggestion-v1.3.png);
-    background-size: contain;
+    background-image:url(../imgs/hero-suggestion-v1.2.png);
+    background-position: left;
+    background-size: cover;
     background-repeat: no-repeat;
 
-    flex: 1 1 720px;
+    flex: 1 0 720px;
+
+    align-items: center;
+    /* commenting align items stretched the box, so does changing button heght as well as if button is merged with box/-check */
+    /* justify-content: center; */
+/* background-position assigned to left */
 }
 
 
 #search-section {
+    padding-top: 300px;
     display: flex;
-    flex: 1 1 300px;
-    /* check */
-    align-items: center;
-    justify-content: center;
+    margin: 0 15% 0 auto; 
 }
 
-form {
-    display: flex;
+@media (max-width:700px) {
+    #search-section {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+@media (max-width:400px) {
+        #search-box {
+        width: 260px;
+    }
+    #search-button {
+        width: 60px;
+    }
 }
 
 #search-box {
@@ -46,7 +61,7 @@ form {
 
 #search-button {
     font-size: 20px;
-    padding: 12px;
+    padding: 14px 32px 10px 24px;
     border-radius: 0 9999px 9999px 0;
     border: 0;
     cursor: pointer;
