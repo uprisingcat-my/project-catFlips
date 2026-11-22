@@ -18,16 +18,23 @@ togglePeople.addEventListener("click",(event)=>{
 searchButton.addEventListener("click",async (event)=>{
     event.preventDefault();
     //remember to clear searchbox
-    const url = `https://api.tvmaze.com/search/shows?q=${searchBox.value}`;
+    let url = `https://api.tvmaze.com/search/shows?q=${searchBox.value}`;
     console.log(url);
-    const urpPeople =`https://api.tvmaze.com/search/people?q=${searchBox.value}`;
+    // const urpPeople =
     // const data = await fetchData(url);
     // displayCards(data);
     // displayCards(await(async()=>{
     //     return await fetchData(url);
     // })()); or
-    // displayCards(await fetchData(url));
-    displayPeople(await fetchData(urpPeople));
+
+    if(togglePeople.classList.contains("selected")) {
+        url = `https://api.tvmaze.com/search/people?q=${searchBox.value}`;
+        console.log(url);
+        displayPeople(await fetchData(url));
+    } else {
+        displayCards(await fetchData(url));
+    }
+    // displayPeople(await fetchData(urpPeople));
 });
 
 async function fetchData(link) {
