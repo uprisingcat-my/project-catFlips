@@ -305,6 +305,7 @@
     - [ ] 14:24 - setteld for radio buttons for search options.
     - [ ] 15:24 - decided on toggle shows/people styles.
     - [ ] 16:11 - implemented toggle switch successfully.
+    - [ ] 17:52 - it is better to add a large text displaying which toggle option is chosen, above the search box.
 
 
 
