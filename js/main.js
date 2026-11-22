@@ -34,7 +34,7 @@ searchButton.addEventListener("click",async (event)=>{
     } else {
         displayCards(await fetchData(url));
     }
-    // displayPeople(await fetchData(urpPeople));
+    searchBox.value="";
 });
 
 async function fetchData(link) {
