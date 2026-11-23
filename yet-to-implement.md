@@ -1,6 +1,29 @@
 # List of features to be implemented.
     - this is to track features that were decided to immplement so they would not be missed.
+## Initial plan
+    primary objectives:
+    - allow user to search TV shows.
+    - retrieve related results and show related information using an appropriate design.
+            - what information is required in the display layout is not explicitly mentioned. Therefore,       
+                - name,
+                - poster image/s,
+                - rating,
+                - genre,
+                - summary
+                - premiered
+                - status
+                - runtime
+                - network.name(available on)
+                - actors (using id) -> cast->usetheir id->fetch and use actor modal
+                are decided to be in the primary design.
 
+    secondary objectives:
+        - add the functionality to search artists.
+        - add more information to the display layout.
+        - search suggestions
+        - sorting by name/rating
+        - filter by (genre, etc)
+        - pagination
 ## Remaining list
     - Results text over search results.
         - displaying "results for: search term".
@@ -22,3 +45,5 @@
     - add fallbacks when images do not load.
         - hero image
         - search icon
+    - change scroll bar colors and check if it can be omitted from page width calculation.
+    - try to implement a modal loop between shows->cast->cast's shows
