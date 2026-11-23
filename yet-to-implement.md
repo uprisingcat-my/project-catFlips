@@ -18,3 +18,4 @@
     - remove searchbox border-highlight.
     - pseudo-classes to highlight buttons of nav.
     - implement fetch error handling.
+    - add a gray bg text to search box.
