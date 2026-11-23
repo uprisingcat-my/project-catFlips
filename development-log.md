@@ -323,6 +323,7 @@
 ## 2026-11-23 10:01
 ## wip-log
     - [ ] 10:02 - attempt at introducing a modal dialog.
-
+    - [ ] 11:44 - design wireframe for modal.
+    - [ ] 12:25 - wireframe designed.
 
 
