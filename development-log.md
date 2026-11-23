@@ -298,6 +298,8 @@
 ## Outcome
     - solved missing image issue, made a function to fetch actor data, added titles and air dates in show search results.
 
+    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+    
 ## 2026-11-22 11:32
 ## wip-log
     - [ ] 11:32 - attempt at fixing design.
@@ -315,6 +317,12 @@
     - covered enough modals to be applied in next session.
     - list down the features to be added to track them properly.
     - design was made more sophisticated.
+
+    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-23 10:01
+## wip-log
+    - [ ] 10:02 - attempt at introducing a modal dialog.
 
 
 
