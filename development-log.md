@@ -330,5 +330,5 @@
     - [ ] 19:10 - re-assigning div wrappers to #details-dialog to simplify flex-wrap behavior.
     - [ ] 20:19 - learned about group querySelector :is() notation.
     - [ ] 20:32 - add acceptable amount of stying for dialog modal.
-
+    - [ ] 21:23 - analyse the saving nature of payload by api.
 
