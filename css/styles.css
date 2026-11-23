@@ -29,12 +29,12 @@ header, footer {
 /* background-position assigned to left */
 }
 
-
 #search-section {
     padding-top: 300px;
     /* display: flex; */
     margin: 0 15% 0 auto; 
 }
+
 #search-tools {
     display: flex;
 }
@@ -57,11 +57,6 @@ header, footer {
     font-weight: 500;
 
     cursor: pointer;
-}
-
-label {
-    color: white;
-    font-size: 24px;
 }
 
 .selected {
