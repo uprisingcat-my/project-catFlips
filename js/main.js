@@ -2,6 +2,11 @@ const searchButton = document.querySelector("#search-button");
 const searchBox = document.querySelector("#search-box");
 const toggleShows = document.querySelector(".toggle-shows");
 const togglePeople = document.querySelector(".toggle-people");
+const detailsDialog = document.querySelector("#details-dialog");
+//dummy
+const dialogTrigger = document.querySelector("#dummy");
+dialogTrigger.addEventListener("click",()=>detailsDialog.showModal());
+//
 
 toggleShows.addEventListener("click",(event)=>{
     event.preventDefault();
