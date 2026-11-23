@@ -325,5 +325,6 @@
     - [ ] 10:02 - attempt at introducing a modal dialog.
     - [ ] 11:44 - design wireframe for modal.
     - [ ] 12:25 - wireframe designed.
+    - [ ] 12:27 - about to investigate the nature of saved payload.
 
 
