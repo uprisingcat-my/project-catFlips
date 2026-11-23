@@ -48,3 +48,4 @@
     - change scroll bar colors and check if it can be omitted from page width calculation.
     - try to implement a modal loop between shows->cast->cast's shows.
     - credit TVmaze.
+    - add error handling for every possible reqested details.
