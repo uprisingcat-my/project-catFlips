@@ -331,4 +331,7 @@
     - [ ] 20:19 - learned about group querySelector :is() notation.
     - [ ] 20:32 - add acceptable amount of stying for dialog modal.
     - [ ] 21:23 - analyse the saving nature of payload by api.
+    - [ ] 22:24 - solution found, dom element dataset property can be used to identify generated cards if the payload is stored outside the calling function.
+
+
 
