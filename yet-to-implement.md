@@ -19,3 +19,6 @@
     - pseudo-classes to highlight buttons of nav.
     - implement fetch error handling.
     - add a gray bg text to search box.
+    - add fallbacks when images do not load.
+        - hero image
+        - search icon
