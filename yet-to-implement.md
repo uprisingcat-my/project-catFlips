@@ -46,4 +46,5 @@
         - hero image
         - search icon
     - change scroll bar colors and check if it can be omitted from page width calculation.
-    - try to implement a modal loop between shows->cast->cast's shows
+    - try to implement a modal loop between shows->cast->cast's shows.
+    - credit TVmaze.
