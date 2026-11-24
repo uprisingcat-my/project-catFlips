@@ -333,5 +333,17 @@
     - [ ] 21:23 - analyse the saving nature of payload by api.
     - [ ] 22:24 - solution found, dom element dataset property can be used to identify generated cards if the payload is stored outside the calling function.
 
+## Solutions and decisions
+    - decided to store json payload letting the details-dialog access aditional data if the cards were clicked for detailed view.
+    - decided to let cards link to cast members which would need a fetch allow access to further details if clicked.
+
+## Outcome
+    - implement a basic modal with minimal styling that can act as the skeleton to display details of shows.
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-24 17:11
+## wip-log
+    - [ ] 17:12 - continue from modal design.
 
 
