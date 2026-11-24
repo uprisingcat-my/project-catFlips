@@ -115,6 +115,7 @@ function displayCards(payload) {
     demoCard.appendChild(demoName);
     demoCard.appendChild(demoAirTime);
     displaySection.appendChild(demoCard);
+    demoCard.addEventListener("click",()=>console.log(activeCardData[demoCard.dataset.index]));
 
     i++;
     }
