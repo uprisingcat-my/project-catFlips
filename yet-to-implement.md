@@ -55,6 +55,7 @@
         - However in card gen, genre list could be displayed in a clickable way which would either heighlight or hide the non relavent cards.
         - cards can be passed the genre array via classList.add but should be careful with empty string and space handling(spaces should be converted to - and empty strings should be filtered by .fliter array method).
         - items in genre seem to have hypens in place of spaces and it was discovered some of them have empty lists, i.e when passing them as classes and if tried to filter/highlight cards according to genre, the genre-less cards will not have any link.
+        - as a solution, inplace of empty genre list, a class name called uncategorized could be passed.
 
 
 <del>
