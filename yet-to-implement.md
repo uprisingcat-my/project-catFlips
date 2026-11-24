@@ -49,8 +49,13 @@
     - try to implement a modal loop between shows->cast->cast's shows.
     - credit TVmaze.
     - add error handling for every possible reqested details.
+    - sorting search results by rating, alphabatical order seems possible and could be implemented.
+        - filtering cards by genre doesnt seem viable with tvmaze api.
+        - max number of cards displayed are 10 and filtering them by genre seems like a waste.
+        - However in card gen, genre list could be displayed in a clickable way which would either heighlight or hide the non relavent cards.
+        - cards can be passed the genre array via classList.add but should be careful with empty string and space handling(spaces should be converted to - and empty strings should be filtered by .fliter array method).
 
-    
+
 <del>
     - fix issue where old animes showing now in air date status in cards. (most likely false null returned by api's database for ending date.)
 </del>
