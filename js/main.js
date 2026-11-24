@@ -3,6 +3,7 @@ const searchBox = document.querySelector("#search-box");
 const toggleShows = document.querySelector(".toggle-shows");
 const togglePeople = document.querySelector(".toggle-people");
 const detailsDialog = document.querySelector("#details-dialog");
+let activeCardData = [];
 
 // #region dummyButton-dialogTrigger
 const dialogTrigger = document.querySelector("#dummy");
@@ -40,11 +41,13 @@ async function fetchData(link) {
     const response = await fetch(link);
     const data = await response.json();
     return data;    
-}//add error handling
+}
 
 function displayCards(payload) {
     const displaySection = document.querySelector("#display-section");
     displaySection.replaceChildren();
+    activeCardData = payload;
+    console.log(activeCardData);
     let i=0;
     while (i<payload.length) {
     const demoCard = document.createElement("div");
@@ -61,7 +64,7 @@ function displayCards(payload) {
         color:white;
         flex: 0 0 210px;
     `;  
-    // lengthy names stretches the card vertically, a fix is needed
+
     if(payload[i]?.show?.image?.medium!=null) {
     demoImg.src=payload[i].show.image.medium;
     demoCard.appendChild(demoImg);
@@ -85,11 +88,15 @@ function displayCards(payload) {
 
     demoName.textContent=payload[i].show.name;
     demoName.style.color="white";
+            console.log(payload[i].show.premiered);
+                    console.log(payload[i].show.ended);
     demoAirTime.textContent=`(${
         payload[i].show.premiered.slice(0,4)
     } - ${
-        payload[i].show.ended===null
+        (payload[i].show.status==="Running")&&(payload[i].show.ended===null)
         ?"NOW"
+        :(payload[i].show.status==="To Be Determined")&&(payload[i].show.ended===null)
+        ?"N/A"
         :payload[i].show.ended.slice(0,4)
     })`;
     demoAirTime.style.color="white";
