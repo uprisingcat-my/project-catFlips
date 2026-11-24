@@ -51,6 +51,11 @@ function displayCards(payload) {
     while (i<payload.length) {
     const demoCard = document.createElement("div");
     demoCard.dataset.index=i;
+    // demoCard.classList.add=`${
+    //     payload[i].show.genres.length!==0
+    //     ?payload[i].show.genres
+    //     :"uncategorized"
+    // }`; use when implementing genre filtering
     const demoImg = document.createElement("img");
     const demoName = document.createElement("div");
     const demoAirTime = document.createElement("div");
@@ -89,7 +94,8 @@ function displayCards(payload) {
     demoName.textContent=payload[i].show.name;
     demoName.style.color="white";
 
-// ## wip-log_2026-11-24_18:59                 
+    // #region airDate handle
+    // ## wip-log_2026-11-24_18:59                 
     if (payload[i].show.status==="In Development") {
         demoAirTime.textContent="In Development";
     } else {
@@ -103,7 +109,8 @@ function displayCards(payload) {
             :payload[i].show.ended.slice(0,4)
         })`;
     }
-    
+// #endregion
+
     demoAirTime.style.color="white";
     demoCard.appendChild(demoName);
     demoCard.appendChild(demoAirTime);
