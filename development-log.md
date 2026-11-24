@@ -354,4 +354,5 @@
         - this was fixed extending the ternary operator which checked show airdates with an additional check.
         - furthermore, the status:In Development was giving both premiered and ended dates null, therefore it had to be handled before anything else with an if.(couldnt take into the same ternary chain since it changes the string literal format `{}-{}` to just a plain string: "")
     - [ ] 21:22 - issue detected: api has outdated data that can still render inaccurate results in frontend. (ie. mushoku tensei ended last season, yet it's still mentions running and ended:null, searchResults:"mushoku" displayed couple more with outdated issues.)
+    - [ ] 22:49 - linked activeCardData with generated cards.
 
