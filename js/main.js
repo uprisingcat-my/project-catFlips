@@ -90,15 +90,19 @@ function displayCards(payload) {
     demoName.style.color="white";
             console.log(payload[i].show.premiered);
                     console.log(payload[i].show.ended);
-    demoAirTime.textContent=`(${
-        payload[i].show.premiered.slice(0,4)
-    } - ${
-        (payload[i].show.status==="Running")&&(payload[i].show.ended===null)
-        ?"NOW"
-        :(payload[i].show.status==="To Be Determined")&&(payload[i].show.ended===null)
-        ?"N/A"
-        :payload[i].show.ended.slice(0,4)
-    })`;
+    if (payload[i].show.status==="In Development") {
+        demoAirTime.textContent="In Development";
+    } else {
+        demoAirTime.textContent=`(${
+            payload[i].show.premiered.slice(0,4)
+        } - ${
+            (payload[i].show.status==="Running")&&(payload[i].show.ended===null)
+            ?"NOW"
+            :(payload[i].show.status==="To Be Determined")&&(payload[i].show.ended===null)
+            ?"N/A"
+            :payload[i].show.ended.slice(0,4)
+        })`;
+    }
     demoAirTime.style.color="white";
 
     demoCard.appendChild(demoName);
