@@ -47,10 +47,10 @@ function displayCards(payload) {
     const displaySection = document.querySelector("#display-section");
     displaySection.replaceChildren();
     activeCardData = payload;
-    console.log(activeCardData);
     let i=0;
     while (i<payload.length) {
     const demoCard = document.createElement("div");
+    demoCard.dataset.index=i;
     const demoImg = document.createElement("img");
     const demoName = document.createElement("div");
     const demoAirTime = document.createElement("div");
