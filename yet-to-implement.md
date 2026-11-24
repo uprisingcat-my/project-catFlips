@@ -49,3 +49,4 @@
     - try to implement a modal loop between shows->cast->cast's shows.
     - credit TVmaze.
     - add error handling for every possible reqested details.
+    - fix issue where old animes showing now in air date status in cards. (most likely false null returned by api's database for ending date.)
