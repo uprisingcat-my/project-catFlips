@@ -345,5 +345,13 @@
 ## 2026-11-24 17:11
 ## wip-log
     - [ ] 17:12 - continue from modal design.
+    - [ ] 17:54 - learned about editor region comments that allows creating visually collapsable regions to improve code radability.
+    - [ ] 18:30 - issue detected(search:node | first detected with console error when searching: yod[couldn't slice null]): some anime displays the airdate as now, though i personally knows they've ended. according to code, the reason for the now status is when the api says ending date is null, however it seems the api's database is simply not updated.
+    - [ ] 18:59 - analyzed the show data of animes i know already over and not and ditected the pattern
+            - ones already ongoing has status:Running and ended:null
+            - ones already over has status:Ended and ended:date
+            - ones that are not properly recorded in the database has status:to be determined and ended:null
+        - this was fixed extending the ternary operator which checked show airdates with an additional check.
+        - furthermore, the status:In Development was giving both premiered and ended dates null, therefore it had to be handled before anything else with an if.(couldnt take into the same ternary chain since it changes the string literal format `{}-{}` to just a plain string: "")
 
 
