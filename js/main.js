@@ -88,8 +88,8 @@ function displayCards(payload) {
 
     demoName.textContent=payload[i].show.name;
     demoName.style.color="white";
-            console.log(payload[i].show.premiered);
-                    console.log(payload[i].show.ended);
+
+// ## wip-log_2026-11-24_18:59                 
     if (payload[i].show.status==="In Development") {
         demoAirTime.textContent="In Development";
     } else {
@@ -103,8 +103,8 @@ function displayCards(payload) {
             :payload[i].show.ended.slice(0,4)
         })`;
     }
+    
     demoAirTime.style.color="white";
-
     demoCard.appendChild(demoName);
     demoCard.appendChild(demoAirTime);
     displaySection.appendChild(demoCard);
