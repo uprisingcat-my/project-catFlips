@@ -356,3 +356,12 @@
     - [ ] 21:22 - issue detected: api has outdated data that can still render inaccurate results in frontend. (ie. mushoku tensei ended last season, yet it's still mentions running and ended:null, searchResults:"mushoku" displayed couple more with outdated issues.)
     - [ ] 22:49 - linked activeCardData with generated cards.
 
+## Solutions and decisions
+    - api outdated data were decided to be handled internally with logical checks after observing known cases as much as possible that coould be done without linking external sources.
+    - filterning by genre was decided to be added later as time permits.
+    - decided to add editor region comments to arrange the code sections in a more readable way.
+
+## Outcome
+    - api outdated content handling was implemented.
+    - region commenting was introduced to the code.
+    - genre filterning was initiated and commented to be used later if time permitted.
