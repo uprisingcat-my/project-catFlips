@@ -371,3 +371,15 @@
 ## 2026-11-25 21:08
 ## wip-log
     - [ ] 21:08 - improve modal-layout-flex behavior for small narrow screens.
+    - [ ] 21:58 - set summary/cast boxes to start wrapping after
+    reaching decided min-width 375px-used the devtools
+    to determine the window width(881px) which summary
+    /cast boxes hit 375px min length to use @media que
+    to apply new flex condition(flex:1 1 375px) to all
+    detail boxes in show-details-dialog.
+    - [ ] 21:58 - still imperfect, @container query is still necessary and should be implemented if time permits.
+    - [ ] 23:28 - applying border box did not fix the card highlight moving the layout issue.
+
+## Outcome
+    - model layout improved.
+    - hover effect was partially fixed.
