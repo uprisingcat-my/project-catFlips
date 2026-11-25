@@ -365,3 +365,9 @@
     - api outdated content handling was implemented.
     - region commenting was introduced to the code.
     - genre filterning was initiated and commented to be used later if time permitted.
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-25 21:08
+## wip-log
+    - [ ] 21:08 - improve modal-layout-flex behavior for small narrow screens.
