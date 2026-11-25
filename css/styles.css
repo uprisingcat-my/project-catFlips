@@ -71,11 +71,21 @@ header, footer {
     }
 }
 @media (max-width:400px) {
-        #search-box {
+    #search-box {
         width: 260px;
     }
     #search-button {
         width: 60px;
+    }
+}
+
+@media (max-width:881px) {
+    #details-dialog :is(
+    .democard-showdetails,
+    .summary-box-showdetails,
+    .status-box-showdetails,
+    .cast-box-showdetails ){
+        flex: 1 1 375px;
     }
 }
 
