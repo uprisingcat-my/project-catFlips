@@ -132,14 +132,16 @@ function displayPeople (payload) {
     const demoName = document.createElement("div");
 
     demoCard.style.cssText = `
+        box-sizing: border-box;
         display:flex; 
         flex-direction:column; 
         text-align:center; 
         margin:20px; 
         background-color:black; 
         color:white;
-        flex: 0 0 210px;
+        flex: 0 0 230px;
     `;  
+    demoCard.classList.add("hoverable");
 
     if(payload[i]?.person?.image?.medium!=null) {
     demoImg.src=payload[i].person.image.medium;
