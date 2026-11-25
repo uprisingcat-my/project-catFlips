@@ -56,6 +56,7 @@
         - cards can be passed the genre array via classList.add but should be careful with empty string and space handling(spaces should be converted to - and empty strings should be filtered by .fliter array method).
         - items in genre seem to have hypens in place of spaces and it was discovered some of them have empty lists, i.e when passing them as classes and if tried to filter/highlight cards according to genre, the genre-less cards will not have any link.
         - as a solution, inplace of empty genre list, a class name called uncategorized could be passed.
+        - use @container rule except @media query to alter modal-flex nature if time permits.
 
 
 <del>
