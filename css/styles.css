@@ -165,7 +165,7 @@ header, footer {
 
 .summary-box-showdetails,
 .cast-box-showdetails {
-    flex-grow: 1;
+    flex: 1 0 375px;
 }
 
 #details-dialog .img-box-showdetails {
