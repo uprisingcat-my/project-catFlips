@@ -383,3 +383,9 @@
 ## Outcome
     - model layout improved.
     - hover effect was partially fixed.
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-26 17:20
+## wip-log
+    - [ ] 17:20 - attempt to complete hover effect.
