@@ -60,19 +60,11 @@ function displayCards(payload) {
     const demoName = document.createElement("div");
     const demoAirTime = document.createElement("div");
 
-    demoCard.style.cssText = `
-        display:flex; 
-        flex-direction:column; 
-        text-align:center; 
-        margin:20px; 
-        background-color:black; 
-        color:white;
-        flex: 0 0 210px;
-    `;  
+    demoCard.classList.add("demo-card");
 
     if(payload[i]?.show?.image?.medium!=null) {
-    demoImg.src=payload[i].show.image.medium;
-    demoCard.appendChild(demoImg);
+        demoImg.src=payload[i].show.image.medium;
+        demoCard.appendChild(demoImg);
     } else {
         const imagePlaceholder = document.createElement("div");
 
@@ -131,21 +123,11 @@ function displayPeople (payload) {
     const demoImg = document.createElement("img");
     const demoName = document.createElement("div");
 
-    demoCard.style.cssText = `
-        box-sizing: border-box;
-        display:flex; 
-        flex-direction:column; 
-        text-align:center; 
-        margin:20px; 
-        background-color:black; 
-        color:white;
-        flex: 0 0 230px;
-    `;  
-    demoCard.classList.add("hoverable");
+    demoCard.classList.add("demo-card");
 
     if(payload[i]?.person?.image?.medium!=null) {
-    demoImg.src=payload[i].person.image.medium;
-    demoCard.appendChild(demoImg);
+        demoImg.src=payload[i].person.image.medium;
+        demoCard.appendChild(demoImg);
     } else {
         const imagePlaceholder = document.createElement("div");
         imagePlaceholder.style.cssText = `
