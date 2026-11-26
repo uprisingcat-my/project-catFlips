@@ -68,17 +68,7 @@ function displayCards(payload) {
     } else {
         const imagePlaceholder = document.createElement("div");
 
-        imagePlaceholder.style.cssText = `
-            min-width:210px; 
-            min-height:295px; 
-            color:white;
-            background-color:black; 
-            font-size:36px;
-            
-            display:flex;
-            justify-content:center;
-            align-items:center;
-        `;
+        imagePlaceholder.classList.add("placeholder-image");
         imagePlaceholder.textContent="no image available :(";
         demoCard.appendChild(imagePlaceholder);        
     }

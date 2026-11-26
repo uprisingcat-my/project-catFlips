@@ -206,11 +206,21 @@ header, footer {
     padding: 4px 0 0 4px;
 }
 
-.hoverable:hover {
-    cursor: pointer;
-    border: 2px solid white;
+.demo-card {
+    display:flex; 
+    flex-direction:column; 
+    text-align:center; 
+    background-color:black; 
+    color:white;
+    flex: 0 0 210px;
+
+    margin: 18px;
+    border: 2px solid transparent;
 }
 
-
+.demo-card:hover {
+    cursor: pointer;
+    border-color: white;
+}
 
 
