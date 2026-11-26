@@ -6,8 +6,8 @@ const detailsDialog = document.querySelector("#details-dialog");
 let activeCardData = [];
 
 // #region dummyButton-dialogTrigger
-const dialogTrigger = document.querySelector("#dummy");
-dialogTrigger.addEventListener("click",()=>detailsDialog.showModal());
+// const dialogTrigger = document.querySelector("#dummy");
+// dialogTrigger.addEventListener("click",()=>detailsDialog.showModal());
 // #endregion
 
 // #region searchChoices-shows/people-toggle
@@ -97,7 +97,27 @@ function displayCards(payload) {
     demoCard.appendChild(demoName);
     demoCard.appendChild(demoAirTime);
     displaySection.appendChild(demoCard);
-    demoCard.addEventListener("click",()=>console.log(activeCardData[demoCard.dataset.index]));
+    demoCard.addEventListener("click",()=>{
+        const details = document.querySelector("#details-dialog");
+        const imgBox = document.querySelector(".img-box-showdetails");
+        const rating = document.querySelector(".rating-showdetails");
+            rating.textContent = "rating: ";
+        const name = document.querySelector(".summary-box-showdetails .name");
+            name.textContent = "-";
+        const img = document.createElement("img");
+            imgBox.replaceChildren();
+        const summaryText = document.querySelector(".summary-box-showdetails .summary-text");
+            summaryText.textContent = "-";
+        const showdata = activeCardData[demoCard.dataset.index];
+        console.log(showdata);
+
+        img.src=showdata.show.image.medium;
+        rating.textContent = `rating: ${showdata.show.rating.average}`;
+        name.textContent = `${showdata.show.name}`;
+        summaryText.textContent = `${showdata.show.summary}`;
+        imgBox.appendChild(img);
+        details.showModal();
+    });
 
     i++;
     }
@@ -134,3 +154,4 @@ function displayPeople (payload) {
     }
     if (i===0) console.log('no results la, try something else');
 }
+
