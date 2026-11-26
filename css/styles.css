@@ -223,4 +223,14 @@ header, footer {
     border-color: white;
 }
 
-
+.placeholder-image {
+    min-width:210px; 
+    min-height:295px; 
+    color:white;
+    background-color:black; 
+    font-size:36px;
+    
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
