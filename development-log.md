@@ -389,3 +389,6 @@
 ## 2026-11-26 17:20
 ## wip-log
     - [ ] 17:20 - attempt to complete hover effect.
+    - [ ] 18:36 - learned that js cssText add inline styling and thus it was the reason styleshhet stying couldnt override some properties. just adding a class instead of assigning properties inline fixed hover-wiggle issues.
+    - [ ] 18:46 - attempt to add details to modal.
+    - [ ] 19:57 - add DOMparser to get rid of html tags in summary-text of api payload.
