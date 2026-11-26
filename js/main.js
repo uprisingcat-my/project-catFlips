@@ -114,7 +114,7 @@ function displayCards(payload) {
         img.src=showdata.show.image.medium;
         rating.textContent = `rating: ${showdata.show.rating.average}`;
         name.textContent = `${showdata.show.name}`;
-        summaryText.textContent = `${showdata.show.summary}`;
+        summaryText.textContent = `${parse(showdata.show.summary)}`;
         imgBox.appendChild(img);
         details.showModal();
     });
@@ -155,3 +155,8 @@ function displayPeople (payload) {
     if (i===0) console.log('no results la, try something else');
 }
 
+function parse(text) {
+    const parser = new DOMParser();
+    const parsedDocument = parser.parseFromString(text,"text/html");
+    return parsedDocument.body.textContent.trim();
+}
