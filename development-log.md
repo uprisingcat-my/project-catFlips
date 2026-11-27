@@ -402,3 +402,4 @@
 ## 2026-11-27 15:24
 ## wip-log
     - [ ] 14:49 - recovered corrupted git repo and started progressing on js.main.
+    - [ ] 16:56 - to get cast info, new fetch and a loop is necessary, and will attempt next.
