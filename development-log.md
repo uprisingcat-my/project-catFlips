@@ -404,3 +404,10 @@
     - [ ] 14:49 - recovered corrupted git repo and started progressing on js.main.
     - [ ] 16:56 - to get cast info, new fetch and a loop is necessary, and will attempt next.
     - [ ] 22:17 - plan and attempt fetching cast info.
+
+## Outcome
+    - recovered corrupted git repo - unexpected.
+    - implement basic genreBox genre-pill generator.
+    - make status,premiered,runtime,network data appear in details dialog and null handle them properly.
+    - seperate demoCard click event attach script into dedicated function-displayShowDialog.
+    - progress halfway through the show cast "name|character" list generation using a loop.
