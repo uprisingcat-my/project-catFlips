@@ -68,7 +68,7 @@ function displayCards(payload) {
     } else {
         const imagePlaceholder = document.createElement("div");
 
-        imagePlaceholder.classList.add("placeholder-image")
+        imagePlaceholder.classList.add("placeholder-image");
         imagePlaceholder.textContent="no image available :(";
         demoCard.appendChild(imagePlaceholder);        
     }
@@ -124,7 +124,17 @@ function displayCards(payload) {
         const showdata = activeCardData[demoCard.dataset.index];
         console.log(showdata);
 
-        img.src=showdata.show.image.medium;
+        if(showdata.show?.image?.medium!=null) {
+            img.src=showdata.show.image.medium;
+            imgBox.appendChild(img);
+        } else {
+            const imagePlaceholder = document.createElement("div");
+
+            imagePlaceholder.classList.add("placeholder-image");
+            imagePlaceholder.textContent="no image available :(";
+            imgBox.appendChild(imagePlaceholder);        
+        }
+
         rating.textContent = `rating: ${
             showdata.show.rating.average===null
             ?"N/A"
@@ -144,7 +154,7 @@ function displayCards(payload) {
         if(i===0) genreBox.textContent="N/A";
 // #endregion
         
-        imgBox.appendChild(img);
+        
         details.showModal();
     });
 
