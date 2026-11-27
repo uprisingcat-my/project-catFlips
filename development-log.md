@@ -392,3 +392,9 @@
     - [ ] 18:36 - learned that js cssText add inline styling and thus it was the reason styleshhet stying couldnt override some properties. just adding a class instead of assigning properties inline fixed hover-wiggle issues.
     - [ ] 18:46 - attempt to add details to modal.
     - [ ] 19:57 - add DOMparser to get rid of html tags in summary-text of api payload.
+
+## Outcome
+    - completed hover effect on cards.
+    - progressed the display of modal details.
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
