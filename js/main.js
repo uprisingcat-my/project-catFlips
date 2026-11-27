@@ -221,12 +221,10 @@ async function displayShowDialog(demoCard) {
     const castList = await fetchData(url);
     i=0;
     while(i<castList.length) {
-        
+        i++;
     }
     
     details.showModal();
 }
 
-async function listCastCredits(id) {
 
-}
