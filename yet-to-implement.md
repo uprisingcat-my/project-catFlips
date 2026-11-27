@@ -57,6 +57,7 @@
         - items in genre seem to have hypens in place of spaces and it was discovered some of them have empty lists, i.e when passing them as classes and if tried to filter/highlight cards according to genre, the genre-less cards will not have any link.
         - as a solution, inplace of empty genre list, a class name called uncategorized could be passed.
         - use @container rule except @media query to alter modal-flex nature if time permits.
+        - program the close button of modal and check if it is possible to add data cleaning for the close button or dismiss event of clicking outside.
 
 
 <del>
