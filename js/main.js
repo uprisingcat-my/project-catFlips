@@ -110,7 +110,16 @@ function displayCards(payload) {
             summaryText.textContent = "-";
         const genreBox = document.querySelector(".genre-box");
             genreBox.replaceChildren();
-        
+        const showStatus = document.querySelector(".show-status");
+            showStatus.textContent="";
+        const showPremiere = document.querySelector(".show-premiere");
+            showPremiere.textContent="";
+        const showRuntime = document.querySelector(".show-runtime");
+            showRuntime.textContent="";
+        const showNetwork = document.querySelector(".show-network");
+            showNetwork.textContent="";
+
+
             
         const showdata = activeCardData[demoCard.dataset.index];
         console.log(showdata);
@@ -119,6 +128,7 @@ function displayCards(payload) {
         rating.textContent = `rating: ${showdata.show.rating.average}`;
         name.textContent = `${showdata.show.name}`;
         summaryText.textContent = `${parse(showdata.show.summary)}`;
+        // #region genre-loop | null-handle        
         let i=0;
         while(i<showdata.show.genres.length) {
             const div = document.createElement("div");
@@ -128,7 +138,8 @@ function displayCards(payload) {
             i++;
         }
         if(i===0) genreBox.textContent="N/A";
-        console.log(genreBox.childElementCount);
+// #endregion
+        
         imgBox.appendChild(img);
         details.showModal();
     });
