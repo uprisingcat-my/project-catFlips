@@ -125,7 +125,11 @@ function displayCards(payload) {
         console.log(showdata);
 
         img.src=showdata.show.image.medium;
-        rating.textContent = `rating: ${showdata.show.rating.average}`;
+        rating.textContent = `rating: ${
+            showdata.show.rating.average===null
+            ?"N/A"
+            :showdata.show.rating.average
+        }`;
         name.textContent = `${showdata.show.name}`;
         summaryText.textContent = `${parse(showdata.show.summary)}`;
         // #region genre-loop | null-handle        
