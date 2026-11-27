@@ -60,6 +60,7 @@
         - program the close button of modal and check if it is possible to add data cleaning for the close button or dismiss event of clicking outside.
         - try adding chain operater for every object access necessary.
         - while loop for genre listing could potentially be paired with the demoCard.dataset.genre if applied.
+        - add styles for genreBox pill and in-modal classes.
 
 
 <del>
