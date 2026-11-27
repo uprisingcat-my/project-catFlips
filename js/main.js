@@ -98,79 +98,7 @@ function displayCards(payload) {
     demoCard.appendChild(demoAirTime);
     displaySection.appendChild(demoCard);
     demoCard.addEventListener("click",()=>{
-        const details = document.querySelector("#details-dialog");
-        const imgBox = document.querySelector(".img-box-showdetails");
-        const rating = document.querySelector(".rating-showdetails");
-            rating.textContent = "rating: ";
-        const name = document.querySelector(".summary-box-showdetails .name");
-            name.textContent = "-";
-        const img = document.createElement("img");
-            imgBox.replaceChildren();
-        const summaryText = document.querySelector(".summary-box-showdetails .summary-text");
-            summaryText.textContent = "-";
-        const genreBox = document.querySelector(".genre-box");
-            genreBox.replaceChildren();
-        const showStatus = document.querySelector(".show-status");
-            showStatus.textContent="";
-        const showPremiere = document.querySelector(".show-premiere");
-            showPremiere.textContent="";
-        const showRuntime = document.querySelector(".show-runtime");
-            showRuntime.textContent="";
-        const showNetwork = document.querySelector(".show-network");
-            showNetwork.textContent="";
-
-
-            
-        const showdata = activeCardData[demoCard.dataset.index];
-        console.log(showdata);
-
-        if(showdata.show?.image?.medium!=null) {
-            img.src=showdata.show.image.medium;
-            imgBox.appendChild(img);
-        } else {
-            const imagePlaceholder = document.createElement("div");
-
-            imagePlaceholder.classList.add("placeholder-image");
-            imagePlaceholder.textContent="no image available :(";
-            imgBox.appendChild(imagePlaceholder);        
-        }
-
-        rating.textContent = `rating: ${
-            showdata.show.rating.average===null
-            ?"N/A"
-            :showdata.show.rating.average
-        }`;
-        name.textContent = `${showdata.show.name}`;
-        summaryText.textContent = `${parse(showdata.show.summary)}`;
-        // #region genre-loop | null-handle        
-        let i=0;
-        while(i<showdata.show.genres.length) {
-            const div = document.createElement("div");
-            div.classList.add("pill","in-modal");
-            div.textContent = `${showdata.show.genres[i]}`;
-            genreBox.appendChild(div);
-            i++;
-        }
-        if(i===0) genreBox.textContent="N/A";
-// #endregion
-        showStatus.textContent=showdata.show.status;
-        showPremiere.textContent=showdata.show.premiered;
-        showdata.show.premiered===null
-        ?showPremiere.textContent="N/A"
-        :showPremiere.textContent=`${showdata.show.premiered}`;
-        showdata.show.runtime===null
-        ?showRuntime.textContent="N/A"
-        :showRuntime.textContent=`${showdata.show.runtime}  minutes`;
-        if (showdata.show.network===null) {
-            if (showdata.show.webChannel!==null) {
-                showNetwork.textContent=`${showdata.show.webChannel.name}`;
-            }
-        } else {
-            showNetwork.textContent=`${showdata.show.network.name}`;
-        }
-
-        
-        details.showModal();
+        displayShowDialog(demoCard);
     });
 
     i++;
@@ -215,4 +143,90 @@ function parse(text) {
     const parsedDocument = parser.
     parseFromString(text,"text/html");
     return parsedDocument.body.textContent.trim();
+}
+
+async function displayShowDialog(demoCard) {
+    const details = document.querySelector("#details-dialog");
+    const imgBox = document.querySelector(".img-box-showdetails");
+    const rating = document.querySelector(".rating-showdetails");
+        rating.textContent = "rating: ";
+    const name = document.querySelector(".summary-box-showdetails .name");
+        name.textContent = "-";
+    const img = document.createElement("img");
+        imgBox.replaceChildren();
+    const summaryText = document.querySelector(".summary-box-showdetails .summary-text");
+        summaryText.textContent = "-";
+    const genreBox = document.querySelector(".genre-box");
+        genreBox.replaceChildren();
+    const showStatus = document.querySelector(".show-status");
+        showStatus.textContent="";
+    const showPremiere = document.querySelector(".show-premiere");
+        showPremiere.textContent="";
+    const showRuntime = document.querySelector(".show-runtime");
+        showRuntime.textContent="";
+    const showNetwork = document.querySelector(".show-network");
+        showNetwork.textContent="";
+
+
+        
+    const showdata = activeCardData[demoCard.dataset.index];
+    console.log(showdata);
+
+    if(showdata.show?.image?.medium!=null) {
+        img.src=showdata.show.image.medium;
+        imgBox.appendChild(img);
+    } else {
+        const imagePlaceholder = document.createElement("div");
+
+        imagePlaceholder.classList.add("placeholder-image");
+        imagePlaceholder.textContent="no image available :(";
+        imgBox.appendChild(imagePlaceholder);        
+    }
+
+    rating.textContent = `rating: ${
+        showdata.show.rating.average===null
+        ?"N/A"
+        :showdata.show.rating.average
+    }`;
+    name.textContent = `${showdata.show.name}`;
+    summaryText.textContent = `${parse(showdata.show.summary)}`;
+    // #region genre-loop | null-handle        
+    let i=0;
+    while(i<showdata.show.genres.length) {
+        const div = document.createElement("div");
+        div.classList.add("pill","in-modal");
+        div.textContent = `${showdata.show.genres[i]}`;
+        genreBox.appendChild(div);
+        i++;
+    }
+    if(i===0) genreBox.textContent="N/A";
+    // #endregion
+    showStatus.textContent=showdata.show.status;
+    showPremiere.textContent=showdata.show.premiered;
+    showdata.show.premiered===null
+    ?showPremiere.textContent="N/A"
+    :showPremiere.textContent=`${showdata.show.premiered}`;
+    showdata.show.runtime===null
+    ?showRuntime.textContent="N/A"
+    :showRuntime.textContent=`${showdata.show.runtime}  minutes`;
+    if (showdata.show.network===null) {
+        if (showdata.show.webChannel!==null) {
+            showNetwork.textContent=`${showdata.show.webChannel.name}`;
+        }
+    } else {
+        showNetwork.textContent=`${showdata.show.network.name}`;
+    }
+
+    const url = `https://api.tvmaze.com/shows/${showdata.show.id}/cast`;
+    const castList = await fetchData(url);
+    i=0;
+    while(i<castList.length) {
+        
+    }
+    
+    details.showModal();
+}
+
+async function listCastCredits(id) {
+
 }
