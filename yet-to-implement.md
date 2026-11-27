@@ -58,6 +58,7 @@
         - as a solution, inplace of empty genre list, a class name called uncategorized could be passed.
         - use @container rule except @media query to alter modal-flex nature if time permits.
         - program the close button of modal and check if it is possible to add data cleaning for the close button or dismiss event of clicking outside.
+        - try adding chain operater for every object access necessary.
 
 
 <del>
