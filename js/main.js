@@ -155,7 +155,11 @@ function displayCards(payload) {
 // #endregion
         showStatus.textContent=showdata.show.status;
         showPremiere.textContent=showdata.show.premiered;
-        showdata.show.runtime===null?"N/A"
+        showdata.show.premiered===null
+        ?showPremiere.textContent="N/A"
+        :showPremiere.textContent=`${showdata.show.premiered}`;
+        showdata.show.runtime===null
+        ?showRuntime.textContent="N/A"
         :showRuntime.textContent=`${showdata.show.runtime}  minutes`;
         if (showdata.show.network===null) {
             if (showdata.show.webChannel!==null) {
