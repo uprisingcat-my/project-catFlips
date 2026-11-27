@@ -153,7 +153,18 @@ function displayCards(payload) {
         }
         if(i===0) genreBox.textContent="N/A";
 // #endregion
-        
+        showStatus.textContent=showdata.show.status;
+        showPremiere.textContent=showdata.show.premiered;
+        showdata.show.runtime===null?"N/A"
+        :showRuntime.textContent=`${showdata.show.runtime}  minutes`;
+        if (showdata.show.network===null) {
+            if (showdata.show.webChannel!==null) {
+                showNetwork.textContent=`${showdata.show.webChannel.name}`;
+            }
+        } else {
+            showNetwork.textContent=`${showdata.show.network.name}`;
+        }
+
         
         details.showModal();
     });
