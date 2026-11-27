@@ -108,6 +108,10 @@ function displayCards(payload) {
             imgBox.replaceChildren();
         const summaryText = document.querySelector(".summary-box-showdetails .summary-text");
             summaryText.textContent = "-";
+        const genreBox = document.querySelector(".genre-box");
+            genreBox.replaceChildren();
+        
+            
         const showdata = activeCardData[demoCard.dataset.index];
         console.log(showdata);
 
@@ -115,6 +119,16 @@ function displayCards(payload) {
         rating.textContent = `rating: ${showdata.show.rating.average}`;
         name.textContent = `${showdata.show.name}`;
         summaryText.textContent = `${parse(showdata.show.summary)}`;
+        let i=0;
+        while(i<showdata.show.genres.length) {
+            const div = document.createElement("div");
+            div.classList.add("pill","in-modal");
+            div.textContent = `${showdata.show.genres[i]}`;
+            genreBox.appendChild(div);
+            i++;
+        }
+        if(i===0) genreBox.textContent="N/A";
+        console.log(genreBox.childElementCount);
         imgBox.appendChild(img);
         details.showModal();
     });
