@@ -210,7 +210,9 @@ function displayPeople (payload) {
 }
 
 function parse(text) {
+    if (text===null) return "N/A";
     const parser = new DOMParser();
-    const parsedDocument = parser.parseFromString(text,"text/html");
+    const parsedDocument = parser.
+    parseFromString(text,"text/html");
     return parsedDocument.body.textContent.trim();
 }
