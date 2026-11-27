@@ -223,7 +223,7 @@ async function displayShowDialog(demoCard) {
     while(i<castList.length) {
         i++;
     }
-    
+    //handle no cast (highly unlikely)
     details.showModal();
 }
 
