@@ -398,3 +398,7 @@
     - progressed the display of modal details.
 
 <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-27 15:24
+## wip-log
+    - [ ] 14:49 - recovered corrupted git repo and started progressing on js.main.
