@@ -77,6 +77,7 @@ function displayCards(payload) {
     demoName.style.color="white";
 
     // #region airDate handle
+        //#region airDate handle-previous version
     // ## wip-log_2026-11-24_18:59                 
     // if (payload[i].show.status==="In Development") {
     //     demoAirTime.textContent="In Development";
@@ -93,9 +94,51 @@ function displayCards(payload) {
     //         :payload[i].show.ended.slice(0,4)
     //     })`;
     // }
-
-
-    console.log(payload[i].show.premiered);
+        //#endregion
+    //## wip-log_2026-11-28_08:41       
+    if (payload[i].show.status==="In Development") {
+        demoAirTime.textContent="In Development";
+    } else if (payload[i].show.status==="Running") {
+        if (payload[i].show.premiered===null&&payload[i].show.ended===null) {
+            demoAirTime.textContent="Running";
+        } else {
+            demoAirTime.textContent=`${
+                payload[i].show.premiered===null
+                ?"N/A"
+                :payload[i].show.premiered.slice(0,4)
+            }-${
+                "NOW"
+            }`;
+        }
+    } else if (payload[i].show.status==="Ended") {
+        if (payload[i].show.premiered===null&&payload[i].show.ended===null) {
+            demoAirTime.textContent="Ended";
+        } else {
+            demoAirTime.textContent=`${
+                payload[i].show.premiered===null
+                ?"N/A"
+                :payload[i].show.premiered.slice(0,4)
+            }-${
+                payload[i].show.ended===null
+                ?"N/A"
+                :payload[i].show.ended.slice(0,4)
+            }`;
+        }
+    } else {
+        if (payload[i].show.premiered===null&&payload[i].show.ended===null) {
+            demoAirTime.textContent="Dates: N/A";
+        } else {
+            demoAirTime.textContent=`${
+                payload[i].show.premiered===null
+                ?"N/A"
+                :payload[i].show.premiered.slice(0,4)
+            }-${
+                payload[i].show.ended===null
+                ?"N/A"
+                :payload[i].show.ended.slice(0,4)
+            }`;
+        }
+    }
 // #endregion
 
     demoAirTime.style.color="white";
