@@ -61,6 +61,7 @@
         - try adding chain operater for every object access necessary.
         - while loop for genre listing could potentially be paired with the demoCard.dataset.genre if applied.
         - add styles for genreBox pill and in-modal classes.
+        - make the search focus on first search result row.
 
 
 <del>
