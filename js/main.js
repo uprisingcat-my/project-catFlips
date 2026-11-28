@@ -2,7 +2,6 @@ const searchButton = document.querySelector("#search-button");
 const searchBox = document.querySelector("#search-box");
 const toggleShows = document.querySelector(".toggle-shows");
 const togglePeople = document.querySelector(".toggle-people");
-const detailsDialog = document.querySelector("#details-dialog");
 let activeCardData = [];
 
 // #region dummyButton-dialogTrigger
@@ -194,7 +193,7 @@ function parse(text) {
 }
 
 function displayShowDialog(demoCard) {
-    const details = document.querySelector("#details-dialog");
+    const details = document.querySelector("#show-details-dialog");
     const imgBox = document.querySelector(".img-box-showdetails");
     const rating = document.querySelector(".rating-showdetails");
         rating.textContent = "rating: ";
@@ -220,7 +219,7 @@ function displayShowDialog(demoCard) {
         
     const showdata = activeCardData[demoCard.dataset.index];
     const urlShowCast = `https://api.tvmaze.com/shows/${showdata.show.id}/cast`;
-    
+
     console.log(showdata);
 
     if(showdata.show?.image?.medium!=null) {
