@@ -421,3 +421,12 @@
     - [ ] 10:51 - deciding actor-details-dialog, layout and what to add.
     - [ ] 10:55 - important details to be added : iimage, name, birthday, show-list (to prevent looking empty since no bio is available.)
     - [ ] 21:47 - attempt at creating details-people-dialog.
+    - [ ] 22:08 - drawing a wireframe.
+    - [ ] 22:38 - country and gender will also be added.
+
+## Outcome
+    - fixed airdate null handling thoroughly.
+    - cast gen was successfully implemented and defined functions to improve the readability and implementation of displayCards script with adding proper asyn functions.
+    - actor details box details were decided.
+    - actor details box wireframe was decided.
+    -actor details box html skeleton was implemented.
