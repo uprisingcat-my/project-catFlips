@@ -62,6 +62,7 @@
         - while loop for genre listing could potentially be paired with the demoCard.dataset.genre if applied.
         - add styles for genreBox pill and in-modal classes.
         - make the search focus on first search result row.
+        - refer mdm modal documents again to make use of close event to use exiting the event as the trigger to clean the details in the modal.
 
 
 <del>
