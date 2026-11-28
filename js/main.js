@@ -78,19 +78,24 @@ function displayCards(payload) {
 
     // #region airDate handle
     // ## wip-log_2026-11-24_18:59                 
-    if (payload[i].show.status==="In Development") {
-        demoAirTime.textContent="In Development";
-    } else {
-        demoAirTime.textContent=`(${
-            payload[i].show.premiered.slice(0,4)
-        } - ${
-            (payload[i].show.status==="Running")&&(payload[i].show.ended===null)
-            ?"NOW"
-            :(payload[i].show.status==="To Be Determined")&&(payload[i].show.ended===null)
-            ?"N/A"
-            :payload[i].show.ended.slice(0,4)
-        })`;
-    }
+    // if (payload[i].show.status==="In Development") {
+    //     demoAirTime.textContent="In Development";
+    // } else {
+    //     demoAirTime.textContent=`(${
+    //         payload[i].show.premiered===null
+    //         ?"N/A"
+    //         :payload[i].show.premiered.slice(0,4)
+    //     } - ${
+    //         (payload[i].show.status==="Running")&&(payload[i].show.ended===null)
+    //         ?"NOW"
+    //         :(payload[i].show.status==="To Be Determined")&&(payload[i].show.ended===null)
+    //         ?"N/A"
+    //         :payload[i].show.ended.slice(0,4)
+    //     })`;
+    // }
+
+
+    console.log(payload[i].show.premiered);
 // #endregion
 
     demoAirTime.style.color="white";
