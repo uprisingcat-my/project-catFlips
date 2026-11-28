@@ -415,3 +415,8 @@
 ## 2026-11-28 08:40
 ## wip-log
     - [ ] 08:41 - add further null handling for airdates since even ended shows has some null premiere dats in database. (api returns should not be trusted)
+    - [ ] 09:41 - resume details dialog cast gen script.
+    - [ ] 10:03 - attempt to take cast gen loop outside the displayShowDetails function since keeping displayShowDetails an async function contributes to delays in response.
+    - [ ] 10:49 - kept the castgen loop script inside an async arrowfunction written inside the displayShowDetails function removing async tag from displayShowDetails.
+    - [ ] 10:51 - deciding actor-details-dialog, layout and what to add.
+    - [ ] 10:55 - important details to be added : iimage, name, birthday, show-list (to prevent looking empty since no bio is available.)
