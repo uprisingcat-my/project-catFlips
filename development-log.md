@@ -411,3 +411,7 @@
     - make status,premiered,runtime,network data appear in details dialog and null handle them properly.
     - seperate demoCard click event attach script into dedicated function-displayShowDialog.
     - progress halfway through the show cast "name|character" list generation using a loop.
+
+## 2026-11-28 08:40
+## wip-log
+    - [ ] 08:41 - add further null handling for airdates since even ended shows has some null premiere dats in database. (api returns should not be trusted)
