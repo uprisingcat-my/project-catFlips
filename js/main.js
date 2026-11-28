@@ -219,6 +219,8 @@ function displayShowDialog(demoCard) {
 
         
     const showdata = activeCardData[demoCard.dataset.index];
+    const urlShowCast = `https://api.tvmaze.com/shows/${showdata.show.id}/cast`;
+    
     console.log(showdata);
 
     if(showdata.show?.image?.medium!=null) {
@@ -266,7 +268,6 @@ function displayShowDialog(demoCard) {
         showNetwork.textContent=`${showdata.show.network.name}`;
     }
 
-    const url = `https://api.tvmaze.com/shows/${showdata.show.id}/cast`;
     //#region castRecord-gen_asyncfunction
     //wip-log_2026-11-28_10:03
     (async (url)=>{
@@ -283,7 +284,7 @@ function displayShowDialog(demoCard) {
         castRecord.textContent="N/A";
         castList.appendChild(castRecord);
     }
-    })(url);
+    })(urlShowCast);
     //#endregion
     details.showModal();
 }
