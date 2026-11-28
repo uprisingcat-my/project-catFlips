@@ -102,19 +102,19 @@ function displayCards(payload) {
         if (payload[i].show.premiered===null&&payload[i].show.ended===null) {
             demoAirTime.textContent="Running";
         } else {
-            demoAirTime.textContent=`${
+            demoAirTime.textContent=`(${
                 payload[i].show.premiered===null
                 ?"N/A"
                 :payload[i].show.premiered.slice(0,4)
             }-${
                 "NOW"
-            }`;
+            })`;
         }
     } else if (payload[i].show.status==="Ended") {
         if (payload[i].show.premiered===null&&payload[i].show.ended===null) {
             demoAirTime.textContent="Ended";
         } else {
-            demoAirTime.textContent=`${
+            demoAirTime.textContent=`(${
                 payload[i].show.premiered===null
                 ?"N/A"
                 :payload[i].show.premiered.slice(0,4)
@@ -122,13 +122,13 @@ function displayCards(payload) {
                 payload[i].show.ended===null
                 ?"N/A"
                 :payload[i].show.ended.slice(0,4)
-            }`;
+            })`;
         }
     } else {
         if (payload[i].show.premiered===null&&payload[i].show.ended===null) {
             demoAirTime.textContent="Dates: N/A";
         } else {
-            demoAirTime.textContent=`${
+            demoAirTime.textContent=`(${
                 payload[i].show.premiered===null
                 ?"N/A"
                 :payload[i].show.premiered.slice(0,4)
@@ -136,7 +136,7 @@ function displayCards(payload) {
                 payload[i].show.ended===null
                 ?"N/A"
                 :payload[i].show.ended.slice(0,4)
-            }`;
+            })`;
         }
     }
 // #endregion
