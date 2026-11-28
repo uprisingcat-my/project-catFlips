@@ -214,7 +214,8 @@ async function displayShowDialog(demoCard) {
         showRuntime.textContent="";
     const showNetwork = document.querySelector(".show-network");
         showNetwork.textContent="";
-
+    const castList = document.querySelector(".cast-list");
+        castList.replaceChildren();
 
         
     const showdata = activeCardData[demoCard.dataset.index];
@@ -266,9 +267,12 @@ async function displayShowDialog(demoCard) {
     }
 
     const url = `https://api.tvmaze.com/shows/${showdata.show.id}/cast`;
-    const castList = await fetchData(url);
+    const castData = await fetchData(url);
     i=0;
-    while(i<castList.length) {
+    while(i<castData.length) {
+        const castRecord = document.createElement("li");
+        castRecord.textContent=`${castData[i].person.name} as ${castData[i].character.name}`;
+        castList.appendChild(castRecord);
         i++;
     }
     //handle no cast (highly unlikely)
