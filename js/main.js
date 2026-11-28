@@ -193,7 +193,7 @@ function parse(text) {
     return parsedDocument.body.textContent.trim();
 }
 
-async function displayShowDialog(demoCard) {
+function displayShowDialog(demoCard) {
     const details = document.querySelector("#details-dialog");
     const imgBox = document.querySelector(".img-box-showdetails");
     const rating = document.querySelector(".rating-showdetails");
@@ -267,7 +267,10 @@ async function displayShowDialog(demoCard) {
     }
 
     const url = `https://api.tvmaze.com/shows/${showdata.show.id}/cast`;
-    const castData = await fetchData(url);
+    //#region castRecord-gen_asyncfunction
+    //wip-log_2026-11-28_10:03
+    (async (url)=>{
+        const castData = await fetchData(url);
     i=0;
     while(i<castData.length) {
         const castRecord = document.createElement("li");
@@ -275,8 +278,15 @@ async function displayShowDialog(demoCard) {
         castList.appendChild(castRecord);
         i++;
     }
-    //handle no cast (highly unlikely)
+    if (i===0) {
+        const castRecord = document.createElement("li");
+        castRecord.textContent="N/A";
+        castList.appendChild(castRecord);
+    }
+    })(url);
+    //#endregion
     details.showModal();
 }
+
 
 
