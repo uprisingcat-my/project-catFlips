@@ -412,6 +412,8 @@
     - seperate demoCard click event attach script into dedicated function-displayShowDialog.
     - progress halfway through the show cast "name|character" list generation using a loop.
 
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
 ## 2026-11-28 08:40
 ## wip-log
     - [ ] 08:41 - add further null handling for airdates since even ended shows has some null premiere dats in database. (api returns should not be trusted)
@@ -421,3 +423,18 @@
     - [ ] 10:51 - deciding actor-details-dialog, layout and what to add.
     - [ ] 10:55 - important details to be added : iimage, name, birthday, show-list (to prevent looking empty since no bio is available.)
     - [ ] 21:47 - attempt at creating details-people-dialog.
+    - [ ] 22:08 - drawing a wireframe.
+    - [ ] 22:38 - country and gender will also be added.
+
+    ## Outcome
+    - fixed airdate null handling thoroughly.
+    - cast gen was successfully implemented and defined functions to improve the readability and implementation of displayCards script with adding proper asyn functions.
+    - actor details box details were decided.
+    - actor details box wireframe was decided.
+    - actor details box html skeleton was implemented.
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-29 08:58
+## wip-log
+    - [ ] 08:58 - add stylings to people-details-dialog.
