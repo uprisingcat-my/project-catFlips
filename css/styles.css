@@ -81,7 +81,7 @@ header, footer {
 
 @media (max-width:881px) {
     #show-details-dialog :is(
-    .democard-showdetails,
+    .democard-details,
     .summary-box-showdetails,
     .status-box-showdetails,
     .cast-box-showdetails ){
@@ -90,7 +90,7 @@ header, footer {
 }
 
 /* @media (max-width:765px) {
-    #show-details-dialog .democard-showdetails {
+    #show-details-dialog .democard-details {
         flex: 1 0 270px;
     }
     #show-details-dialog .status-box-showdetails {
@@ -155,33 +155,38 @@ header, footer {
     width: 100%;
 }
 
-.demobasic-showdetails, .demoadvance-showdetails {
+.demobasic-showdetails,
+.demoadvance-showdetails,
+.demobasic-peopledetails {
     display: flex;
     flex-wrap: wrap;
     gap: 32px;
 }
 
-.democard-showdetails,
+.democard-details,
 .summary-box-showdetails,
 .status-box-showdetails,
-.cast-box-showdetails {
+.cast-box-showdetails,
+.details-box-peopledetails,
+.castcredits-peopledetails {
     background-color: #3D3266;
     display: flex;
     flex-direction: column;
 }
 
-.democard-showdetails,
+.democard-details,
 .status-box-showdetails {
     flex: 0 0 210px;
 }
 
 .summary-box-showdetails,
-.cast-box-showdetails {
+.cast-box-showdetails,
+.details-box-peopledetails {
     flex: 1 0 375px;
 }
 
-#show-details-dialog .img-box-showdetails,
-#people-details-dialog .democard-peopledetails {
+#show-details-dialog .img-box-details,
+#people-details-dialog .img-box-details {
     margin: 0 auto;
     height: 295px;
     width: 210px;
@@ -194,7 +199,7 @@ header, footer {
     text-align: center;
 }
 
-.democard-showdetails {
+.democard-details.showdetails {
     height: 315px;
 }
 
