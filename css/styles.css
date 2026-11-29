@@ -89,14 +89,11 @@ header, footer {
     }
 }
 
-@media (max-width:881px) {
+/* @media (max-width:881px) {
     #people-details-dialog .demobasic-peopledetails {
         width: 100%;
     }
-    #people-details-dialog .castcredits-peopledetails {
-        flex-shrink: 1;
-    }
-}
+} */
 
 /* @media (max-width:765px) {
     #show-details-dialog .democard-showdetails {
@@ -288,9 +285,9 @@ header, footer {
     max-height: 295px;
 }
 
-.details-box-peopledetails {
+/* .details-box-peopledetails {
     flex-grow: 1;
-}
+} */
 
 .democard-peopledetails,
 .details-box-peopledetails,
@@ -299,7 +296,7 @@ header, footer {
 }
 
 .castcredits-peopledetails {
-    flex: 1 0 375px;
+    flex: 1 1 375px;
 }
 
 #people-details-dialog :is(h1, h2, h3, p) {
