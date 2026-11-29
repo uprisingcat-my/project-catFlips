@@ -217,7 +217,7 @@ header, footer {
 .genre-box {
     display: flex;
     flex-wrap: wrap;
-    padding-left: 4px;
+    padding: 4px;
 }
 
 .pill {
