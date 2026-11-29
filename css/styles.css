@@ -209,7 +209,7 @@ header, footer {
     padding: 4px 16px;
 }
 
-#show-details-dialog :is(h1,h2,p) {
+#show-details-dialog :is(h1,h2,p), .pill {
     margin: 0;
     padding: 4px 0 0 4px;
 }
