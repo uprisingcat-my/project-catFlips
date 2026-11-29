@@ -209,9 +209,22 @@ header, footer {
     padding: 4px 16px;
 }
 
-#show-details-dialog :is(h1,h2,p), .pill {
+#show-details-dialog :is(h1,h2,p) {
     margin: 0;
     padding: 4px 0 0 4px;
+}
+
+.genre-box {
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 4px;
+}
+
+.pill {
+    margin: 2px;
+    border-radius: 99999px;
+    border: 2px solid gray;
+    padding: 4px 10px;
 }
 
 .demo-card {
