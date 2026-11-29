@@ -62,7 +62,7 @@
         - while loop for genre listing could potentially be paired with the demoCard.dataset.genre if applied.
         - add styles for genreBox pill and in-modal classes.
         - make the search focus on first search result row.
-
+        - add episode count
 
 <del>
     - fix issue where old animes showing now in air date status in cards. (most likely false null returned by api's database for ending date.)
