@@ -144,10 +144,10 @@ function displayCards(payload) {
     demoAirTime.style.color="white";
     demoCard.appendChild(demoName);
     demoCard.appendChild(demoAirTime);
-    displaySection.appendChild(demoCard);
     demoCard.addEventListener("click",()=>{
         displayShowDialog(demoCard);
     });
+    displaySection.appendChild(demoCard);
 
     i++;
     }
@@ -157,6 +157,7 @@ function displayCards(payload) {
 function displayPeople (payload) {
     const displaySection = document.querySelector("#display-section");
     displaySection.replaceChildren();
+    activeCardData = payload;
     let i=0;
     while (i<payload.length) {
     const demoCard = document.createElement("div");
@@ -164,6 +165,7 @@ function displayPeople (payload) {
     const demoName = document.createElement("div");
 
     demoCard.classList.add("demo-card");
+    demoCard.dataset.index=i;
 
     if(payload[i]?.person?.image?.medium!=null) {
         demoImg.src=payload[i].person.image.medium;
@@ -178,7 +180,9 @@ function displayPeople (payload) {
     demoName.textContent=payload[i].person.name;
     demoName.style.color="white";
     demoCard.appendChild(demoName);
+    demoCard.addEventListener("click",()=>displayPeopleDialog(demoCard));
     displaySection.appendChild(demoCard);
+
 
     i++;
     }
@@ -289,5 +293,24 @@ function displayShowDialog(demoCard) {
     details.showModal();
 }
 
+function displayPeopleDialog(demoCard) {
+    const details = document.querySelector("#people-details-dialog");
+    const imgBox = document.querySelector(".img-box-peopledetails");
+        imgBox.replaceChildren();
+    const img = document.createElement("img");
 
+    const peopleData = activeCardData[demoCard.dataset.index];
+
+    if (peopleData.person.image.medium!==null) {
+        img.src = peopleData.person.image.medium;
+        imgBox.appendChild(img);
+    } else {
+        const imagePlaceholder = document.createElement("div");
+
+        imagePlaceholder.classList.add("placeholder-image");
+        imagePlaceholder.textContent="no image available :(";
+        imgBox.appendChild(imagePlaceholder);  
+    }
+    details.showModal();
+}
 
