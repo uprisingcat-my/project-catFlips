@@ -302,7 +302,7 @@ header, footer {
     flex: 1 0 375px;
 }
 
-#people-details-dialog :is(h1,h3,p) {
+#people-details-dialog :is(h1, h2, h3, p) {
     margin: 0;
     padding: 4px 0 0 4px;
 }
