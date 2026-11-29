@@ -127,7 +127,8 @@ header, footer {
     background-color:#0B0B1B;
 }
 
-#show-details-dialog {
+#show-details-dialog,
+#people-details-dialog {
     height: 70%;
     width: 70%;
     border: none;
@@ -138,12 +139,13 @@ header, footer {
     align-items: center;
 }
 
-#show-details-dialog:open {
+#show-details-dialog:open,
+#people-details-dialog:open {
     display: flex;
     flex-direction: column;
 }
 
-.wrapper-showdetails {
+.wrapper-details {
     display: flex;
     flex-direction: column;
     color: white;
@@ -178,7 +180,8 @@ header, footer {
     flex: 1 0 375px;
 }
 
-#show-details-dialog .img-box-showdetails {
+#show-details-dialog .img-box-showdetails,
+#people-details-dialog .democard-peopledetails {
     margin: 0 auto;
     height: 295px;
     width: 210px;
