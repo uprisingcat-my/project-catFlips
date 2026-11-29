@@ -127,7 +127,8 @@ header, footer {
     background-color:#0B0B1B;
 }
 
-#show-details-dialog {
+#show-details-dialog,
+#people-details-dialog {
     height: 70%;
     width: 70%;
     border: none;
@@ -138,7 +139,8 @@ header, footer {
     align-items: center;
 }
 
-#show-details-dialog:open {
+#show-details-dialog:open,
+#people-details-dialog:open {
     display: flex;
     flex-direction: column;
 }
@@ -153,7 +155,8 @@ header, footer {
     width: 100%;
 }
 
-.demobasic-showdetails, .demoadvance-showdetails {
+.demobasic-showdetails,
+.demoadvance-showdetails {
     display: flex;
     flex-wrap: wrap;
     gap: 32px;
@@ -178,8 +181,8 @@ header, footer {
     flex: 1 0 375px;
 }
 
-#show-details-dialog .img-box-showdetails {
-    margin: 0 auto;
+#show-details-dialog .img-box-showdetails,
+#people-details-dialog .img-box-peopledetails {
     height: 295px;
     width: 210px;
     background-color: black;
@@ -201,7 +204,8 @@ header, footer {
     padding: 4px 16px;
 }
 
-#show-details-dialog :is(h1,h2,p) {
+#show-details-dialog :is(h1,h2,p),
+#people-details-dialog h2 {
     margin: 0;
     padding: 4px 0 0 4px;
 }
@@ -234,4 +238,33 @@ header, footer {
     justify-content:center;
     align-items:center;
     text-align: center;
+}
+
+/* peopledetails */
+
+.wrapper-peopledetails {
+    display: flex;
+    flex-wrap: wrap;
+    color: white;
+    justify-content: flex-start;
+    gap:32px;
+    overflow-y: auto;
+    width: 100%;
+    height: 100%;
+}
+
+.democard-peopledetails,
+.details-box-peopledetails,
+.castcredits-peopledetails {
+    background-color: #3D3266;
+}
+
+.democard-peopledetails {
+    height: 295px;
+}
+
+.demobasic-peopledetails {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
 }
