@@ -441,3 +441,4 @@
     - [ ] 10:54 - completed the people-details-dialog skeleton.
     - [ ] 13:00 - fix styling issues of people dialog modal.
     - [ ] 13:02 - people details will be linked to people modal in next session.
+    - [ ] 14:21 - attempt to attach an index to actor cards to attach click event handlers to call people modal upon each click.
