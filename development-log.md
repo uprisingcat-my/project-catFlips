@@ -442,3 +442,4 @@
     - [ ] 13:00 - fix styling issues of people dialog modal.
     - [ ] 13:02 - people details will be linked to people modal in next session.
     - [ ] 14:21 - attempt to attach an index to actor cards to attach click event handlers to call people modal upon each click.
+    - [ ] 17:54 - header/footer fixing and linking, overall page height management to cover the viewport are to be given priority next.
