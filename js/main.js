@@ -298,10 +298,18 @@ function displayPeopleDialog(demoCard) {
     const imgBox = document.querySelector(".img-box-peopledetails");
         imgBox.replaceChildren();
     const img = document.createElement("img");
+    const name = document.querySelector(".details-box-peopledetails .name");
+        name.textContent="Name: -"
+    const gender = document.querySelector(".details-box-peopledetails .gender");
+        gender.textContent="Gender: -";
+    const dob = document.querySelector(".details-box-peopledetails .dob");
+        dob.textContent="Date of Birth: -";
+    const country = document.querySelector(".details-box-peopledetails .country");
+        country.textContent="Country: -";
 
     const peopleData = activeCardData[demoCard.dataset.index];
 
-    if (peopleData.person.image.medium!==null) {
+    if (peopleData.person?.image?.medium!=null) {
         img.src = peopleData.person.image.medium;
         imgBox.appendChild(img);
     } else {
@@ -311,6 +319,17 @@ function displayPeopleDialog(demoCard) {
         imagePlaceholder.textContent="no image available :(";
         imgBox.appendChild(imagePlaceholder);  
     }
+    name.textContent = peopleData.person.name;
+    peopleData.person?.gender!=null
+    ?gender.textContent=`Gender: ${peopleData.person.gender}`
+    :gender.textContent="Gender: N/A";
+    peopleData.person?.birthday!=null
+    ?dob.textContent=`Date of Birth: ${peopleData.person.birthday}`
+    :dob.textContent="Date of Birth: N/A";
+    peopleData.person?.country?.name!=null
+    ?country.textContent=`Country: ${peopleData.person.country.name}`
+    :country.textContent="Country: N/A";
+    console.log(peopleData);
     details.showModal();
 }
 
