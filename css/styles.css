@@ -81,7 +81,7 @@ header, footer {
 
 @media (max-width:881px) {
     #show-details-dialog :is(
-    .democard-details,
+    .democard-showdetails,
     .summary-box-showdetails,
     .status-box-showdetails,
     .cast-box-showdetails ){
@@ -90,7 +90,7 @@ header, footer {
 }
 
 /* @media (max-width:765px) {
-    #show-details-dialog .democard-details {
+    #show-details-dialog .democard-showdetails {
         flex: 1 0 270px;
     }
     #show-details-dialog .status-box-showdetails {
@@ -127,8 +127,7 @@ header, footer {
     background-color:#0B0B1B;
 }
 
-#show-details-dialog,
-#people-details-dialog {
+#show-details-dialog {
     height: 70%;
     width: 70%;
     border: none;
@@ -139,13 +138,12 @@ header, footer {
     align-items: center;
 }
 
-#show-details-dialog:open,
-#people-details-dialog:open {
+#show-details-dialog:open {
     display: flex;
     flex-direction: column;
 }
 
-.wrapper-details {
+.wrapper-showdetails {
     display: flex;
     flex-direction: column;
     color: white;
@@ -155,38 +153,32 @@ header, footer {
     width: 100%;
 }
 
-.demobasic-showdetails,
-.demoadvance-showdetails,
-.demobasic-peopledetails {
+.demobasic-showdetails, .demoadvance-showdetails {
     display: flex;
     flex-wrap: wrap;
     gap: 32px;
 }
 
-.democard-details,
+.democard-showdetails,
 .summary-box-showdetails,
 .status-box-showdetails,
-.cast-box-showdetails,
-.details-box-peopledetails,
-.castcredits-peopledetails {
+.cast-box-showdetails {
     background-color: #3D3266;
     display: flex;
     flex-direction: column;
 }
 
-.democard-details,
+.democard-showdetails,
 .status-box-showdetails {
     flex: 0 0 210px;
 }
 
 .summary-box-showdetails,
-.cast-box-showdetails,
-.details-box-peopledetails {
+.cast-box-showdetails {
     flex: 1 0 375px;
 }
 
-#show-details-dialog .img-box-details,
-#people-details-dialog .img-box-details {
+#show-details-dialog .img-box-showdetails {
     margin: 0 auto;
     height: 295px;
     width: 210px;
@@ -199,7 +191,7 @@ header, footer {
     text-align: center;
 }
 
-.democard-details.showdetails {
+.democard-showdetails {
     height: 315px;
 }
 
