@@ -306,8 +306,11 @@ function displayPeopleDialog(demoCard) {
         dob.textContent="Date of Birth: -";
     const country = document.querySelector(".details-box-peopledetails .country");
         country.textContent="Country: -";
+    const castCreditsList = document.querySelector(".castcredit-list");
+        castCreditsList.replaceChildren();
 
     const peopleData = activeCardData[demoCard.dataset.index];
+    const urlPeopleCastCredits = `https://api.tvmaze.com/people/${peopleData.person.id}/castcredits`;
 
     if (peopleData.person?.image?.medium!=null) {
         img.src = peopleData.person.image.medium;
@@ -329,6 +332,36 @@ function displayPeopleDialog(demoCard) {
     peopleData.person?.country?.name!=null
     ?country.textContent=`Country: ${peopleData.person.country.name}`
     :country.textContent="Country: N/A";
+
+    //#region castcreditrecords-gen_asyncfunction
+    (async (url)=>{
+        const castCreditData = await fetchData(url);
+        console.log(castCreditData);
+        let i = 0;
+        while (i<castCreditData.length) {
+            const castCreditRecord = document.createElement("li");
+            const showTitle = document.createElement("span");
+                showTitle.style.fontWeight=700;
+                showTitle.textContent=castCreditData[i]._links.show.name;
+            const characterName = document.createElement("span");
+                characterName.style.fontStyle="italic";
+                characterName.textContent=` - ${castCreditData[i]._links.character.name}`;
+            castCreditRecord.append(showTitle,characterName);
+            castCreditsList.appendChild(castCreditRecord);
+            i++;
+        }
+        if (i===0) {
+            const castCreditRecord = document.createElement("li");
+            castCreditRecord.textContent = "N/A";
+            castCreditsList.appendChild(castCreditRecord);
+        }
+    })(urlPeopleCastCredits);
+    //#endregion
+
+
+
+
+
     console.log(peopleData);
     details.showModal();
 }
