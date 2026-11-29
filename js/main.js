@@ -279,7 +279,13 @@ function displayShowDialog(demoCard) {
     i=0;
     while(i<castData.length) {
         const castRecord = document.createElement("li");
-        castRecord.textContent=`${castData[i].person.name} as ${castData[i].character.name}`;
+        const actorName = document.createElement("span");
+            actorName.style.fontWeight = 700;
+            actorName.textContent = castData[i].person.name;
+        const characterName = document.createElement("span");
+            characterName.style.fontStyle ="italic";
+            characterName.textContent = ` as ${castData[i].character.name}`;
+        castRecord.append(actorName, characterName);
         castList.appendChild(castRecord);
         i++;
     }
