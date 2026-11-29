@@ -438,3 +438,6 @@
 ## 2026-11-29 08:58
 ## wip-log
     - [ ] 08:58 - add stylings to people-details-dialog.
+    - [ ] 10:54 - completed the people-details-dialog skeleton.
+    - [ ] 13:00 - fix styling issues of people dialog modal.
+    - [ ] 13:02 - people details will be linked to people modal in next session.
