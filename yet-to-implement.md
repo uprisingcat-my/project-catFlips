@@ -64,6 +64,7 @@
         - make the search focus on first search result row.
         - add episode count.
         - add backdrops to dialog modals.
+        - change pillbox border color if time permits.
 
 <del>
     - fix issue where old animes showing now in air date status in cards. (most likely false null returned by api's database for ending date.)
