@@ -11,7 +11,7 @@
     <header>
         <nav id="header-nav">
             <a href="#"><img src="#"></a>
-            <a href="#">Shows</a>
+            <a id="dummy" onclick="document.querySelector('#people-details-dialog').showModal();" href="#">Shows</a>
             <a href="#">People</a>
             <a href="#">Login</a>
             <a href="#">Register</a>
@@ -83,6 +83,24 @@
                     <ul class="cast-list"></ul>
                 </div>
             </div>
+        </div>
+        <button class="details-close">close</button>
+    </dialog>
+    <dialog id="people-details-dialog" closedby="any">
+        <div class="wrapper-peopledetails">
+            <div class="demobasic-peopledetails">
+                <div class="democard-peopledetails"></div>
+                <div class="details-box-peopledetails">
+                    <h2 class="name">Name: </h1>
+                    <h2 class="gender">Gender: </h2>
+                    <h2 class="dob">Date of Birth: </h2>
+                    <h2 class="country">Country: </h2>
+                </div>
+            </div>
+            <div class="castcredits-peopledetails">
+                <ul class="castcredit-list"></ul>
+            </div>
+            <div class="castcredits-peopledetails"></div>
         </div>
         <button class="details-close">close</button>
     </dialog>
