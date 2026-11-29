@@ -194,7 +194,7 @@ function parse(text) {
 }
 
 function displayShowDialog(demoCard) {
-    const details = document.querySelector("#details-dialog");
+    const details = document.querySelector("#show-details-dialog");
     const imgBox = document.querySelector(".img-box-showdetails");
     const rating = document.querySelector(".rating-showdetails");
         rating.textContent = "rating: ";
