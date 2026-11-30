@@ -122,8 +122,8 @@ header, footer {
 
 #display-section {
     box-sizing: border-box;
-    max-height: 50vh;
-    padding: 5vh;
+    /* max-height: 50vh; */
+    padding: 50px;
     overflow-y: auto;
     overflow-x: hidden;
 
