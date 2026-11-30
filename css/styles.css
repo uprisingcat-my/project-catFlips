@@ -17,6 +17,7 @@ header, footer {
     align-items: center;
 }
 
+/*#region-header-nav*/
 #header-nav {
     display: flex;
     gap: 16px;
@@ -43,6 +44,13 @@ header, footer {
     font-size: 24px;
     font-family: Arial, Helvetica, sans-serif;
 }
+/*#endregion*/
+/* #region-gooter-nav */
+    footer {
+        justify-content: center;
+        gap: 20px;
+    }
+/* #endregion */
 
 #hero-section {
     max-height: 640px;
