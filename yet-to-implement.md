@@ -65,6 +65,8 @@
         - add episode count.
         - add backdrops to dialog modals.
         - change pillbox border color if time permits.
+        - fix footer section.
+        - add search button color if possible.
 
 <del>
     - fix issue where old animes showing now in air date status in cards. (most likely false null returned by api's database for ending date.)

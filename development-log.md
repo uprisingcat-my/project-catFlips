@@ -452,3 +452,6 @@
 ## 2026-11-30 19:40
 ## wip-log
     - [ ] 19:40 - start with page height fix to fit the viewport.
+    - [ ] 20:46 - fixed an issue where summary box stretched more than democard making shows-dialog look empty.
+    - [ ] 00:08 - most of the apparant issues are fixed.
+    - [ ] 00:08 - footer section should be fixed asap.
