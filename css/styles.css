@@ -61,7 +61,7 @@ header, footer {
 
 .selected {
     border-bottom: solid white;
-    font-weight: 900;
+    font-weight: 700;
 }
 
 @media (max-width:700px) {
