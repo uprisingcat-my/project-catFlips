@@ -87,6 +87,11 @@ header, footer {
     .cast-box-showdetails ) {
         flex: 1 1 375px;
     }
+    #show-details-dialog :is(
+    .summary-box-showdetails
+    ,.summary-text) {
+    height: auto;
+    }
 }
 
 /* @media (max-width:881px) {
@@ -183,6 +188,13 @@ header, footer {
     flex: 1 0 375px;
 }
 
+.summary-text {
+    overflow-y: auto;
+    border-width: 4px 0;
+    border-style: solid;
+    border-color: #1f2038;
+}
+
 #show-details-dialog .img-box-showdetails,
 #people-details-dialog .img-box-peopledetails {
     height: 295px;
@@ -196,6 +208,7 @@ header, footer {
     text-align: center;
 }
 
+.summary-box-showdetails,
 .democard-showdetails {
     height: 315px;
 }
