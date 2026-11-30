@@ -190,7 +190,7 @@ function displayPeople (payload) {
 }
 
 function parse(text) {
-    if (text===null) return "N/A";
+    if (text==null||text=="") return " N/A";
     const parser = new DOMParser();
     const parsedDocument = parser.
     parseFromString(text,"text/html");
