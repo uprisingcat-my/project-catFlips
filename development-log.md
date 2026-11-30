@@ -446,3 +446,9 @@
 
 ## Outcome
     - basic functionality of the page was copleted.
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-11-30 19:40
+## wip-log
+    - [ ] 19:40 - start with page height fix to fit the viewport.
