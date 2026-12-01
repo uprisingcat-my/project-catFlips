@@ -88,7 +88,8 @@
     - scroll up button to move up to search box and remove display scroll/overflow-y.
     - add error handling for every possible reqested details.
     - try adding chain operater for every object access necessary.
-    - use @container rule except @media query to alter modal-flex nature
+    - use @container rule except @media query to alter modal-flex nature.
+    - organize element/element-sanitizing to a seperate block in each dialogfunction.
 
     
 <del>
