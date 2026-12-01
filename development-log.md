@@ -455,3 +455,7 @@
     - [ ] 20:46 - fixed an issue where summary box stretched more than democard making shows-dialog look empty.
     - [ ] 00:08 - most of the apparant issues are fixed.
     - [ ] 00:08 - footer section should be fixed asap.
+
+## Outcome
+    - header section was completed.
+    - an acceptable logo was introduced.
