@@ -71,10 +71,10 @@
 
 ## Priority list 
     - complete footer. #
-    - program the close button of modal and check if it is possible to add data cleaning for the close button or dismiss event of clicking outside.
+    - program the close button of modal and check if it is possible to add data cleaning for the close button or dismiss event of clicking outside. #
     - Results text over search results.
         - displaying "results for: search term".
-        - displaying "no results found" for empty results.
+        - displaying "no results found" for empty results. #
     - focus the screen on search results.
     - remove searchbox border-highlight.
     - implement fetch error handling.
@@ -101,4 +101,8 @@
     - change scroll bar colors and check if it can be omitted from page width calculation.
     - add styles for genreBox pill and in-modal classes. 
     - complete footer.
+    - program the close button of modal and check if it is possible to add data cleaning for the close button or dismiss event of clicking outside.
+    - Results text over search results.
+        - displaying "results for: search term".
+        - displaying "no results found" for empty results.
 </del>
