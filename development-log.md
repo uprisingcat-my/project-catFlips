@@ -466,4 +466,5 @@
 ## wip-log
     - [ ] 15:46 - prepare a priority list to complete.
     - [ ] 16:12 - yet-to-implement priority list is to be progressed first.
-    - [ ] 18:48 - start by adding TVmaze 
+    - [ ] 18:48 - start by adding TVmaze .
+    - [ ] 21:01 - completed footer styling.

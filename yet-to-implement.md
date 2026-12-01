@@ -70,7 +70,7 @@
     - change login/register font.
 
 ## Priority list 
-    - complete footer.
+    - complete footer. #
     - program the close button of modal and check if it is possible to add data cleaning for the close button or dismiss event of clicking outside.
     - Results text over search results.
         - displaying "results for: search term".
@@ -78,12 +78,13 @@
     - focus the screen on search results.
     - remove searchbox border-highlight.
     - implement fetch error handling.
-    - add episode count.
     - add backdrops to dialog modals.
+    - add dialog boxes for about and contact in footer.
     
     - add fallbacks when images do not load.
         - hero image
         - search icon
+    - add episode count.
     - scroll up button to move up to search box and remove display scroll/overflow-y.
     - add error handling for every possible reqested details.
     - try adding chain operater for every object access necessary.
@@ -98,4 +99,5 @@
     - design Modal and fetch show results there.
     - change scroll bar colors and check if it can be omitted from page width calculation.
     - add styles for genreBox pill and in-modal classes. 
+    - complete footer.
 </del>
