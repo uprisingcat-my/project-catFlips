@@ -183,7 +183,19 @@ footer a {
     cursor: pointer;
 }
 
-#display-section {
+#display-section-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.section-title {
+    padding: 20px;
+    font-size: 28px;
+    color: #827a99;
+    text-align: center;
+}
+
+.display-section {
     box-sizing: border-box;
     padding: 50px;
     overflow-y: auto;
