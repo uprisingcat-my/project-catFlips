@@ -38,8 +38,8 @@ searchButton.addEventListener("click",async (event)=>{
     searchBox.value="";
 });
 
-detailsClose.forEach((button)=>{
-    button.addEventListener("click", (event)=>{
+detailsClose.forEach((closeButton)=>{
+    closeButton.addEventListener("click", (event)=>{
     event.target.closest("dialog").close();
     });
 });
