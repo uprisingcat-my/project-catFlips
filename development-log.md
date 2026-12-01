@@ -469,3 +469,5 @@
     - [ ] 18:48 - start by adding TVmaze .
     - [ ] 21:01 - completed footer styling.
     - [ ] 22:32 - close button programming.
+    - [ ] 23:52 - adding search results text for display-section.
+    - [ ] 00:29 - add basic functionality of search results title.
