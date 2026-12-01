@@ -208,6 +208,7 @@ footer a {
     display: flex;
     flex-direction: column;
     border: 8px solid #827a99;
+    font-family: 'Times New Roman', Times, serif;
 }
 
 .wrapper-showdetails {
