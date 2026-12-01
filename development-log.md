@@ -468,3 +468,4 @@
     - [ ] 16:12 - yet-to-implement priority list is to be progressed first.
     - [ ] 18:48 - start by adding TVmaze .
     - [ ] 21:01 - completed footer styling.
+    - [ ] 22:32 - close button programming.
