@@ -3,6 +3,7 @@ const searchBox = document.querySelector("#search-box");
 const toggleShows = document.querySelector(".toggle-shows");
 const togglePeople = document.querySelector(".toggle-people");
 const detailsDialog = document.querySelector("#details-dialog");
+const detailsClose = document.querySelectorAll(".details-close");
 let activeCardData = [];
 
 // #region dummyButton-dialogTrigger
@@ -35,6 +36,12 @@ searchButton.addEventListener("click",async (event)=>{
         displayCards(await fetchData(url));
     }
     searchBox.value="";
+});
+
+detailsClose.forEach((button)=>{
+    button.addEventListener("click", (event)=>{
+    event.target.closest("dialog").close();
+    });
 });
 
 async function fetchData(link) {
