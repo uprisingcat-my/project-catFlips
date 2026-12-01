@@ -31,11 +31,11 @@ searchButton.addEventListener("click",async (event)=>{
     if(togglePeople.classList.contains("selected")) {
         url = `https://api.tvmaze.com/search/people?q=${searchBox.value}`;
         console.log(url);
-        displayPeople(await fetchData(url));
+        displayPeople(await fetchData(url),searchBox.value);
     } else {
-        displayCards(await fetchData(url));
+        displayShows(await fetchData(url),searchBox.value);
     }
-    searchBox.value="";
+    // searchBox.value="";
 });
 
 detailsClose.forEach((closeButton)=>{
@@ -50,9 +50,11 @@ async function fetchData(link) {
     return data;    
 }
 
-function displayCards(payload) {
-    const displaySection = document.querySelector("#display-section");
-    displaySection.replaceChildren();
+function displayShows(payload, searchString) {
+    const displaySection = document.querySelector(".display-section");
+        displaySection.replaceChildren();
+    const sectionTitle = document.querySelector(".section-title");
+        sectionTitle.textContent = "";
     activeCardData = payload;
     let i=0;
     while (i<payload.length) {
@@ -154,16 +156,19 @@ function displayCards(payload) {
     demoCard.addEventListener("click",()=>{
         displayShowDialog(demoCard);
     });
+    sectionTitle.textContent = `Results for: ${searchString}`;
     displaySection.appendChild(demoCard);
 
     i++;
     }
-    if (i===0) console.log('no results la, try something else');
+    if (i===0) sectionTitle.textContent = "No results found :(";
 }
 
-function displayPeople (payload) {
-    const displaySection = document.querySelector("#display-section");
-    displaySection.replaceChildren();
+function displayPeople (payload, searchString) {
+    const displaySection = document.querySelector(".display-section");
+        displaySection.replaceChildren();
+    const sectionTitle = document.querySelector(".section-title");
+        sectionTitle.textContent = "";
     activeCardData = payload;
     let i=0;
     while (i<payload.length) {
@@ -188,12 +193,13 @@ function displayPeople (payload) {
     demoName.style.color="white";
     demoCard.appendChild(demoName);
     demoCard.addEventListener("click",()=>displayPeopleDialog(demoCard));
+    sectionTitle.textContent = `Results for: ${searchString}`;
     displaySection.appendChild(demoCard);
 
 
     i++;
     }
-    if (i===0) console.log('no results la, try something else');
+    if (i===0) sectionTitle.textContent = "No results found :(";
 }
 
 function parse(text) {
