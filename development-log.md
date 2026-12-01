@@ -465,3 +465,4 @@
 ## 2026-12-01 15:45
 ## wip-log
     - [ ] 15:46 - prepare a priority list to complete.
+    - [ ] 16:12 - yet-to-implement priority list is to be progressed first.
