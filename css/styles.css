@@ -196,6 +196,7 @@ header, footer {
 #people-details-dialog:open {
     display: flex;
     flex-direction: column;
+    border: 8px solid #827a99;
 }
 
 .wrapper-showdetails {
