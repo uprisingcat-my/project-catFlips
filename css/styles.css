@@ -49,6 +49,8 @@ header, footer {
     footer {
         justify-content: center;
         gap: 20px;
+
+        border-top: 8px solid #827a99;
     }
 /* #endregion */
 
