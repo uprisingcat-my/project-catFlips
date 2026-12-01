@@ -276,6 +276,11 @@ footer a {
     margin: 24px auto 4px;
     max-width: 100px;
     padding: 4px 16px;
+    color: #827a99;
+    background-color: #3D3266;
+    border: 2px solid #827a99;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
 #show-details-dialog :is(h1,h2,p) {
