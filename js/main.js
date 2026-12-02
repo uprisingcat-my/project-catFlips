@@ -51,6 +51,7 @@ async function fetchData(link) {
 }
 
 function displayShows(payload, searchString) {
+    const displaySectionContainer=document.querySelector("#display-section-container");
     const displaySection = document.querySelector(".display-section");
         displaySection.replaceChildren();
     const sectionTitle = document.querySelector(".section-title");
@@ -162,9 +163,12 @@ function displayShows(payload, searchString) {
     i++;
     }
     if (i===0) sectionTitle.textContent = "No results found :(";
+    displaySectionContainer.focus({preventScroll: true});
+    displaySectionContainer.scrollIntoView({behavior: "smooth", block: "start"});
 }
 
 function displayPeople (payload, searchString) {
+    const displaySectionContainer=document.querySelector("#display-section-container");
     const displaySection = document.querySelector(".display-section");
         displaySection.replaceChildren();
     const sectionTitle = document.querySelector(".section-title");
@@ -200,6 +204,9 @@ function displayPeople (payload, searchString) {
     i++;
     }
     if (i===0) sectionTitle.textContent = "No results found :(";
+
+    displaySectionContainer.focus({preventScroll: true});
+    displaySectionContainer.scrollIntoView({behavior: "smooth", block: "start"});
 }
 
 function parse(text) {
