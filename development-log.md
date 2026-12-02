@@ -490,3 +490,4 @@
                     - = 1 or above: focused before tabindex=0 and discouraged since it can mess with visual and logical focus order.
                     all are programmatic focusable, i.e. .focus() enabled.
     - [ ] 09:15 - add focus() to showdialog and peopledialog img boxes using the technique.
+    - [ ] 21:32 - add missing focus script to people dialog.
