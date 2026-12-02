@@ -481,3 +481,12 @@
 
 <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
+## 2026-12-02 09:10
+## wip-log
+    - [ ] 09:10 - learned about tab index.
+                    - div by default not focusable.
+                    - tabindex = 0 normally by tab/shift tab.
+                    - = -1 disable focusing by tab.
+                    - = 1 or above: focused before tabindex=0 and discouraged since it can mess with visual and logical focus order.
+                    all are programmatic focusable, i.e. .focus() enabled.
+    - [ ] 09:15 - add focus() to showdialog and peopledialog img boxes using the technique.
