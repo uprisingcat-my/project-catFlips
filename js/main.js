@@ -310,6 +310,7 @@ function displayShowDialog(demoCard) {
     })(urlShowCast);
     //#endregion
     details.showModal();
+    imgBox.focus();
 }
 
 function displayPeopleDialog(demoCard) {
@@ -383,5 +384,6 @@ function displayPeopleDialog(demoCard) {
 
     console.log(peopleData);
     details.showModal();
+    imgBox.focus();
 }
 
