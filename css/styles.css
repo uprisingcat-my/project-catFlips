@@ -196,7 +196,7 @@ footer a {
 }
 
 .section-title {
-    padding: 20px;
+    padding-top: 40px;
     font-size: 28px;
     color: #827a99;
     text-align: center;
@@ -329,12 +329,12 @@ footer a {
     flex: 0 0 210px;
 
     margin: 18px;
-    border: 2px solid transparent;
+    border: 4px solid transparent;
 }
 
 .demo-card:hover {
     cursor: pointer;
-    border-color: white;
+    border-color: #827a99;
 }
 
 .placeholder-image {
