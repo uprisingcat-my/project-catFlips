@@ -76,11 +76,12 @@
         - displaying "results for: search term".
         - displaying "no results found" for empty results. #
     - focus the screen on search results. #
-    - remove searchbox border-highlight.
+    - remove searchbox border-highlight. #
+    - add backdrops to dialog modals. #
     - implement fetch error handling.
-    - add backdrops to dialog modals.
     - add dialog boxes for about and contact in footer.
     
+    - add tab logo.
     - add fallbacks when images do not load.
         - hero image
         - search icon
@@ -89,6 +90,7 @@
     - add error handling for every possible reqested details.
     - try adding chain operater for every object access necessary.
     - use @container rule except @media query to alter modal-flex nature.
+    - add searchbox stretch with flex.
     - organize element/element-sanitizing to a seperate block in each dialogfunction.
     - focus the screen on imagebox of dialogs.
 
@@ -107,4 +109,6 @@
         - displaying "results for: search term".
         - displaying "no results found" for empty results.
     - focus the screen on search results.
+    - remove searchbox border-highlight.
+    - add backdrops to dialog modals.
 </del>
