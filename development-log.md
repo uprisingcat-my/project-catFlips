@@ -471,3 +471,13 @@
     - [ ] 22:32 - close button programming.
     - [ ] 23:52 - adding search results text for display-section.
     - [ ] 00:29 - add basic functionality of search results title.
+
+## Outcome
+    - complete basic footer design.
+    - programmed the close button of modals.
+    - Results text over search results.
+        - displaying "results for: search term".
+        - displaying "no results found" for empty results.
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
