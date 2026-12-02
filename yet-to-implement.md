@@ -75,7 +75,7 @@
     - Results text over search results.
         - displaying "results for: search term".
         - displaying "no results found" for empty results. #
-    - focus the screen on search results.
+    - focus the screen on search results. #
     - remove searchbox border-highlight.
     - implement fetch error handling.
     - add backdrops to dialog modals.
@@ -90,6 +90,7 @@
     - try adding chain operater for every object access necessary.
     - use @container rule except @media query to alter modal-flex nature.
     - organize element/element-sanitizing to a seperate block in each dialogfunction.
+    - focus the screen on imagebox of dialogs.
 
     
 <del>
@@ -105,4 +106,5 @@
     - Results text over search results.
         - displaying "results for: search term".
         - displaying "no results found" for empty results.
+    - focus the screen on search results.
 </del>
