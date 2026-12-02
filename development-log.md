@@ -494,3 +494,4 @@
     - [ ] 21:42 - next searchbox border highlight will be removed.
     - [ ] 22:33 - use pseudo class :focus on searchbox and changed the outline property to get 2px solid light purple-gray outline.
     - [ ] 22:35 - add a bgcolor change to search button when hovered.
+    - [ ] 23:02 - chose to use ::backdrop->background-color and rgba(0,0,0,0.8) to get an opaque bg rather than using background-filter:blur(??px) for aesthetics.
