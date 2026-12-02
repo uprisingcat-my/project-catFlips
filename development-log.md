@@ -492,3 +492,5 @@
     - [ ] 09:15 - add focus() to showdialog and peopledialog img boxes using the technique.
     - [ ] 21:32 - add missing focus script to people dialog.
     - [ ] 21:42 - next searchbox border highlight will be removed.
+    - [ ] 22:33 - use pseudo class :focus on searchbox and changed the outline property to get 2px solid light purple-gray outline.
+    - [ ] 22:35 - add a bgcolor change to search button when hovered.
