@@ -146,10 +146,6 @@ footer a {
     #search-box {
         width: 260px;
     }
-    #search-section#search-button {
-        width: 60px;
-        padding: auto;
-    }
 }
 
 @media (max-width:881px) {
@@ -164,6 +160,18 @@ footer a {
     .summary-box-showdetails
     ,.summary-text) {
     height: auto;
+    }
+}
+
+@media (min-width:600px) {
+    #people-details-dialog {
+        min-width: 600px;
+    }
+}
+
+@media (max-width:600px) {
+    #people-details-dialog {
+        width: 85%;
     }
 }
 
@@ -354,7 +362,6 @@ footer a {
 
 #people-details-dialog {
     height: 70%;
-    width: 600px;
     border: none;
     background-color: #1f2038;
     align-items: center;
