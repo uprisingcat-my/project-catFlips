@@ -26,12 +26,12 @@ searchButton.addEventListener("click",async (event)=>{
     let url = `https://api.tvmaze.com/search/shows?q=${searchBox.value}`;
     if(togglePeople.classList.contains("selected")) {
         url = `https://api.tvmaze.com/search/people?q=${searchBox.value}`;
-        const data = await fetchData(url);
+        const data = await fetchData(url, "main");
         if (data!=="fetch-failed") {
             displayPeople(data, searchBox.value);
         }
     } else {
-        const data = await fetchData(url);
+        const data = await fetchData(url, "main");
         if (data!=="fetch-failed") {
             displayShows(data, searchBox.value);
         }
@@ -44,7 +44,7 @@ detailsClose.forEach((closeButton)=>{
     });
 });
 
-async function fetchData(link) {
+async function fetchData(link, caller) {
     try {
         const response = await fetch(link);
         if (!response.ok) {
@@ -59,10 +59,12 @@ async function fetchData(link) {
         const data = await response.json();
         return data;    
     } catch(error) {
-        if (error instanceof TypeError) {
-            document.querySelector(".section-title").textContent = "Please check your internet connection :(";
-        } else {
-            document.querySelector(".section-title").textContent = error.message;
+        if (caller === "main") {
+            if (error instanceof TypeError) {
+                document.querySelector(".section-title").textContent = "Please check your internet connection :(";
+            } else {
+                document.querySelector(".section-title").textContent = error.message;
+            }
         }
         return "fetch-failed";
     }
@@ -315,25 +317,31 @@ function displayShowDialog(demoCard) {
     //#region castRecord-gen_asyncfunction
     //wip-log_2026-11-28_10:03
     (async (url)=>{
-        const castData = await fetchData(url);
-    i=0;
-    while(i<castData.length) {
-        const castRecord = document.createElement("li");
-        const actorName = document.createElement("span");
-            actorName.style.fontWeight = 700;
-            actorName.textContent = castData[i].person.name;
-        const characterName = document.createElement("span");
-            characterName.style.fontStyle ="italic";
-            characterName.textContent = ` as ${castData[i].character.name}`;
-        castRecord.append(actorName, characterName);
-        castList.appendChild(castRecord);
-        i++;
-    }
-    if (i===0) {
-        const castRecord = document.createElement("li");
-        castRecord.textContent="N/A";
-        castList.appendChild(castRecord);
-    }
+        const castData = await fetchData(url, "sub");
+        if (castData !== "fetch-failed") {
+            i=0;
+            while(i<castData.length) {
+                const castRecord = document.createElement("li");
+                const actorName = document.createElement("span");
+                    actorName.style.fontWeight = 700;
+                    actorName.textContent = castData[i].person.name;
+                const characterName = document.createElement("span");
+                    characterName.style.fontStyle ="italic";
+                    characterName.textContent = ` as ${castData[i].character.name}`;
+                castRecord.append(actorName, characterName);
+                castList.appendChild(castRecord);
+                i++;
+            }
+            if (i===0) {
+                const castRecord = document.createElement("li");
+                castRecord.textContent="N/A";
+                castList.appendChild(castRecord);
+            }
+        } else {
+            const castRecord = document.createElement("li");
+            castRecord.textContent="Failed to fetch :(";
+            castList.appendChild(castRecord);
+        }
     })(urlShowCast);
     //#endregion
     details.showModal();
