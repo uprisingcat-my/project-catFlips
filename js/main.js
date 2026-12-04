@@ -6,10 +6,6 @@ const detailsDialog = document.querySelector("#details-dialog");
 const detailsClose = document.querySelectorAll(".details-close");
 let activeCardData = [];
 
-// #region dummyButton-dialogTrigger
-// const dialogTrigger = document.querySelector("#dummy");
-// dialogTrigger.addEventListener("click",()=>detailsDialog.showModal());
-// #endregion
 
 // #region searchChoices-shows/people-toggle
 toggleShows.addEventListener("click",(event)=>{
@@ -406,10 +402,6 @@ function displayPeopleDialog(demoCard) {
         }
     })(urlPeopleCastCredits);
     //#endregion
-
-
-
-
 
     console.log(peopleData);
     details.showModal();
