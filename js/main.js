@@ -30,12 +30,16 @@ searchButton.addEventListener("click",async (event)=>{
     let url = `https://api.tvmaze.com/search/shows?q=${searchBox.value}`;
     if(togglePeople.classList.contains("selected")) {
         url = `https://api.tvmaze.com/search/people?q=${searchBox.value}`;
-        console.log(url);
-        displayPeople(await fetchData(url),searchBox.value);
+        const data = await fetchData(url);
+        if (data!=="fetch-failed") {
+            displayPeople(data, searchBox.value);
+        }
     } else {
-        displayShows(await fetchData(url),searchBox.value);
+        const data = await fetchData(url);
+        if (data!=="fetch-failed") {
+            displayShows(data, searchBox.value);
+        }
     }
-    // searchBox.value="";
 });
 
 detailsClose.forEach((closeButton)=>{
@@ -45,9 +49,27 @@ detailsClose.forEach((closeButton)=>{
 });
 
 async function fetchData(link) {
-    const response = await fetch(link);
-    const data = await response.json();
-    return data;    
+    try {
+        const response = await fetch(link);
+        if (!response.ok) {
+            if (response.status === 429) {
+                throw new Error("Too many requests - Please try again later");
+            } else if (response.status >= 500) {
+                throw new Error("Server error :(");
+            } else {
+                throw new Error("Unexpected error :(");
+            }
+        }
+        const data = await response.json();
+        return data;    
+    } catch(error) {
+        if (error instanceof TypeError) {
+            document.querySelector(".section-title").textContent = "Please check your internet connection :(";
+        } else {
+            document.querySelector(".section-title").textContent = error.message;
+        }
+        return "fetch-failed";
+    }
 }
 
 function displayShows(payload, searchString) {
