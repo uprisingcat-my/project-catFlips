@@ -302,9 +302,11 @@ function displayShowDialog(demoCard) {
     showdata.show.runtime===null
     ?showRuntime.textContent="N/A"
     :showRuntime.textContent=`${showdata.show.runtime}  minutes`;
-    if (showdata.show.network===null) {
-        if (showdata.show.webChannel!==null) {
+    if (showdata.show?.network===null) {
+        if (showdata.show?.webChannel!==null) {
             showNetwork.textContent=`${showdata.show.webChannel.name}`;
+        } else {
+            showNetwork.textContent="N/A";
         }
     } else {
         showNetwork.textContent=`${showdata.show.network.name}`;
