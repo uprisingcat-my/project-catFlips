@@ -519,3 +519,6 @@
 ## 2026-12-04 10:20
 ## wip-log
     - [ ] 10:20 - attempting to add fetch error handling.
+    - [ ] 12:23 - successfully finished implementing fetch error handling.
+    - [ ] 12:37 - checked optional chaining throughout the script and added missing optional chaining upto rating.average and paused to save time fore report writing.
+    - [ ] 12:38 - resume report writing.
