@@ -78,7 +78,7 @@
     - focus the screen on search results. #
     - remove searchbox border-highlight. #
     - add backdrops to dialog modals. #
-    - implement fetch error handling.
+    - implement fetch error handling. #
     - add dialog boxes for about and contact in footer.
     
     - add tab logo.
@@ -111,4 +111,5 @@
     - focus the screen on search results.
     - remove searchbox border-highlight.
     - add backdrops to dialog modals.
+    - fetch error handling.
 </del>
