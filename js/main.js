@@ -390,24 +390,29 @@ function displayPeopleDialog(demoCard) {
 
     //#region castcreditrecords-gen_asyncfunction
     (async (url)=>{
-        const castCreditData = await fetchData(url);
-        console.log(castCreditData);
-        let i = 0;
-        while (i<castCreditData.length) {
+        const castCreditData = await fetchData(url, "sub");
+        if (castCreditData !== "fetch-failed") {
+            let i = 0;
+            while (i<castCreditData.length) {
+                const castCreditRecord = document.createElement("li");
+                const showTitle = document.createElement("span");
+                    showTitle.style.fontWeight=700;
+                    showTitle.textContent=castCreditData[i]._links.show.name;
+                const characterName = document.createElement("span");
+                    characterName.style.fontStyle="italic";
+                    characterName.textContent=` - ${castCreditData[i]._links.character.name}`;
+                castCreditRecord.append(showTitle,characterName);
+                castCreditsList.appendChild(castCreditRecord);
+                i++;
+            }
+            if (i===0) {
+                const castCreditRecord = document.createElement("li");
+                castCreditRecord.textContent = "N/A";
+                castCreditsList.appendChild(castCreditRecord);
+            }
+        } else {
             const castCreditRecord = document.createElement("li");
-            const showTitle = document.createElement("span");
-                showTitle.style.fontWeight=700;
-                showTitle.textContent=castCreditData[i]._links.show.name;
-            const characterName = document.createElement("span");
-                characterName.style.fontStyle="italic";
-                characterName.textContent=` - ${castCreditData[i]._links.character.name}`;
-            castCreditRecord.append(showTitle,characterName);
-            castCreditsList.appendChild(castCreditRecord);
-            i++;
-        }
-        if (i===0) {
-            const castCreditRecord = document.createElement("li");
-            castCreditRecord.textContent = "N/A";
+            castCreditRecord.textContent = "Failed to fetch :(";
             castCreditsList.appendChild(castCreditRecord);
         }
     })(urlPeopleCastCredits);
