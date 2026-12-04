@@ -277,7 +277,7 @@ function displayShowDialog(demoCard) {
     }
 
     rating.textContent = `rating: ${
-        showdata.show.rating.average===null
+        showdata.show?.rating?.average===null
         ?"N/A"
         :showdata.show.rating.average
     }`;
