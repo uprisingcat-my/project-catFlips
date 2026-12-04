@@ -495,3 +495,24 @@
     - [ ] 22:33 - use pseudo class :focus on searchbox and changed the outline property to get 2px solid light purple-gray outline.
     - [ ] 22:35 - add a bgcolor change to search button when hovered.
     - [ ] 23:02 - chose to use ::backdrop->background-color and rgba(0,0,0,0.8) to get an opaque bg rather than using background-filter:blur(??px) for aesthetics.
+
+## Outcome
+    - fixed focus issues.
+    - complete searchtools basic styling requirements. (search box stretching will only be implemented if time permits).
+    - add backdrop for dialogs.
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-12-03 10:16
+## mini-fix
+    - fix previously undetected overflow issue of peopledialog.
+    - remove deadcode.
+
+## Outcome
+    - slight fixes on dialogs.
+    - removed several dead codes.
+    - pregressed with the report writing.
+        - halfway through JS topic.
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
