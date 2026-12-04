@@ -516,3 +516,6 @@
 
 <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
+## 2026-12-04 10:20
+## wip-log
+    - [ ] 10:20 - attempting to add fetch error handling.
