@@ -534,3 +534,9 @@
 ## 2026-12-05 11:01
 ## wip-log
     - [ ] 11:01 - attempt at adjusting menu item resizing for screens-sizes of < 375px since it overflew in redmi note 14 5g (personoal mobile).
+    - [ ] 11:09 - two new issues detected.
+        :in samsung galaxy A12
+            - screen overflow did not happen but modal behaved like a popover.
+            - in desktop-view of mobile browsers, details dialogs stretched vertically. (not sure if fixing is neceessary for this issue.)
+    - [ ] 13:22 - screen-overflow fixed.
+    - [ ] 13:30 - user-select is set to none in login/register item-nav.
