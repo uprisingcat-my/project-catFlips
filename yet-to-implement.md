@@ -80,6 +80,7 @@
     - add backdrops to dialog modals. #
     - implement fetch error handling. #
     - add dialog boxes for about and contact in footer.
+    - add more padding for details in dialogs.
     
     - add tab logo.
     - add fallbacks when images do not load.
