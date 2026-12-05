@@ -81,6 +81,7 @@
     - implement fetch error handling. #
     - add dialog boxes for about and contact in footer.
     - add more padding for details in dialogs.
+    - fix details dialog stretching issue in tablet interfaces.
     
     - add tab logo.
     - add fallbacks when images do not load.
