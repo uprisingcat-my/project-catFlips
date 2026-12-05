@@ -540,3 +540,4 @@
             - in desktop-view of mobile browsers, details dialogs stretched vertically. (not sure if fixing is neceessary for this issue.)
     - [ ] 13:22 - screen-overflow fixed.
     - [ ] 13:30 - user-select is set to none in login/register item-nav.
+    - [ ] 23:14 - issue detected - dialog stretching issue was detected in a mobile/tablet interface available in edge. 
