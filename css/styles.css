@@ -22,14 +22,37 @@ header, footer {
 /*#region-header-nav*/
 #header-nav {
     display: flex;
-    gap: 16px;
     width: 100%;
-    margin-right: 16px;
+    height: 100px;
+}
+
+.menu-items-nav {
+    display: flex;
+    align-items: center;
+    background-color: #312852;
 }
 
 .item-nav {
     align-items: center;
-    display: flex;
+    display: flex; 
+    padding: 0 8px;
+    height: 100%;
+    width: 100px;
+    justify-content: center;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.item-nav h3 {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+}
+.item-nav:hover {
+    background-color: #3D3266;
+    cursor: pointer;
 }
 
 .logo-nav img {
@@ -37,7 +60,9 @@ header, footer {
 }
 
 .logo-nav {
+    display: flex;
     margin-right: auto;
+    align-items: center;
 }
 
 .item-nav a {
@@ -145,6 +170,21 @@ footer a {
 @media (max-width:400px) {
     #search-box {
         width: 260px;
+    }
+    #header-nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    #header-nav .logo-nav {
+        margin-left: auto;
+    }
+    .menu-items-nav {
+        width: 100%;
+    }
+    .menu-items-nav .item-nav {
+        width: 50%;
+        justify-content: center;
     }
 }
 
