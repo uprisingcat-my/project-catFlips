@@ -528,3 +528,9 @@
     - fetch error handling was complete.
     - added more optional chaining.
     - report writing progress 70%
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-12-05 11:01
+## wip-log
+    - [ ] 11:01 - attempt at adjusting menu item resizing for screens-sizes of < 375px since it overflew in redmi note 14 5g (personoal mobile).
