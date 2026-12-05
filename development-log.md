@@ -523,3 +523,8 @@
     - [ ] 12:37 - checked optional chaining throughout the script and added missing optional chaining upto rating.average and paused to save time fore report writing.
     - [ ] 12:38 - resume report writing.
     - [ ] 13:03 - mini session.
+
+## Outcome
+    - fetch error handling was complete.
+    - added more optional chaining.
+    - report writing progress 70%
