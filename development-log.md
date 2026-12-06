@@ -554,3 +554,15 @@
     - [ ] 20:44 - in the middle of wireframe design.
     - [ ] 20:44 - detected an issue.
                     - poor connection of mine led the web page to pass the initial check of fetch error handling and display  the results for: string but none of the images succeeded in loading and console displayed a volly of failed messages. almost all the cards apart from one(as i rememeber) had broken image icon to indicate the failed image load.
+    - [ ] 20:59 - minor issue detected.
+                    - show name and airdates could be aligned to center.
+    - [ ] 00:07 - wireframes are completed.
+    - [ ] 00:07 - report completed.
+    - [ ] 00:31 - add missing page numbers.
+
+## Outcome
+    - wireframes completed.
+    - report completed.
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
