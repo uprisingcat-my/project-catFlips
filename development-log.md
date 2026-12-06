@@ -546,3 +546,11 @@
 ## Outcome
     - menu item resizing fixed for smaller screens.
     - progressed final version of 1st wireframe.
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-12-06 20:44
+## wip-log
+    - [ ] 20:44 - in the middle of wireframe design.
+    - [ ] 20:44 - detected an issue.
+                    - poor connection of mine led the web page to pass the initial check of fetch error handling and display  the results for: string but none of the images succeeded in loading and console displayed a volly of failed messages. almost all the cards apart from one(as i rememeber) had broken image icon to indicate the failed image load.
