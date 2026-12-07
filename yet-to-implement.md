@@ -76,13 +76,16 @@
         - displaying "results for: search term".
         - displaying "no results found" for empty results. #
     - focus the screen on search results. #
+    - focus the screen on imagebox of dialogs. #
     - remove searchbox border-highlight. #
     - add backdrops to dialog modals. #
     - implement fetch error handling. #
+    - fix details dialog stretching issue in tablet interfaces. #
     - add dialog boxes for about and contact in footer.
+    - add searchbox stretch with flex.
     - add more padding for details in dialogs.
-    - fix details dialog stretching issue in tablet interfaces.
     
+
     - add tab logo.
     - add fallbacks when images do not load.
         - hero image
@@ -92,9 +95,7 @@
     - add error handling for every possible reqested details.
     - try adding chain operater for every object access necessary.
     - use @container rule except @media query to alter modal-flex nature.
-    - add searchbox stretch with flex.
     - organize element/element-sanitizing to a seperate block in each dialogfunction.
-    - focus the screen on imagebox of dialogs.
 
     
 <del>
@@ -114,4 +115,6 @@
     - remove searchbox border-highlight.
     - add backdrops to dialog modals.
     - fetch error handling.
+    - fix details dialog stretching issue in tablet interfaces.
+    - focus the screen on imagebox of dialogs.
 </del>
