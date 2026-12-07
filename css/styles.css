@@ -399,6 +399,11 @@ footer a {
     text-align: center;
 }
 
+.demo-card-date {
+    margin-top: auto;
+    background-color: #1f2038;
+}
+
 /* peopledetails */
 
 #people-details-dialog {
