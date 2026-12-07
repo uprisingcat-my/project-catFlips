@@ -271,6 +271,12 @@ footer a {
     align-items: center;
 }
 
+@media (min-height:1025px) and (min-width:600px){
+    #show-details-dialog {
+        height: fit-content;
+    }
+}
+
 #show-details-dialog:open,
 #people-details-dialog:open {
     display: flex;
