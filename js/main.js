@@ -91,6 +91,7 @@ function displayShows(payload, searchString) {
     const demoAirTime = document.createElement("div");
 
     demoCard.classList.add("demo-card");
+    demoAirTime.classList.add("demo-card-date");
 
     if(payload[i]?.show?.image?.medium!=null) {
         demoImg.src=payload[i].show.image.medium;
