@@ -566,3 +566,17 @@
 
 <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
+## 2026-12-07 22:48
+## wip-log
+    - [ ] 22:48 - attempt at fixing show name and date align.
+    - [ ] 23:12 - provided an acceptable fix by making gap between show name and dates and giving dates a different bg color.
+    - [ ] 23:30 - just now realized putting media queries to a single spot is not the best organising texhnique and not doing so could have solved selector issues :3.
+    - [ ] 23:43 - realized that I had completely forgotton about tablet screens T-T.
+    - [ ] 23:49 - learned chaining media queries with and and checked both min-width/height and filtered those weird screen sizes and fix dialog stretch issue.
+
+## Outcome
+    - fix show name and date aling issue.
+    - learned more about media queries.
+    - fix dialog stretching in certain tablet screens.
+
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
