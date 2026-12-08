@@ -10,6 +10,7 @@ let activeCardData = [];
 
 
 // #region searchChoices-shows/people-toggle
+
 toggleShows.addEventListener("click",(event)=>{
     event.preventDefault();
     toggleShows.classList.add("selected");
@@ -21,9 +22,11 @@ togglePeople.addEventListener("click",(event)=>{
     togglePeople.classList.add("selected");
     toggleShows.classList.remove("selected");
 });
+
 // #endregion
 
 // #region searchButton
+
 searchButton.addEventListener("click",async (event)=>{
     event.preventDefault();
     let url = `https://api.tvmaze.com/search/shows?q=${searchBox.value}`;
@@ -141,6 +144,7 @@ function displayShows(payload, searchString) {
     const sectionTitle = document.querySelector(".section-title");
         sectionTitle.textContent = "";
     activeCardData = payload;
+
     let i=0;
     while (i<payload.length) {
     const demoCard = document.createElement("div");
@@ -263,6 +267,7 @@ function displayPeople (payload, searchString) {
     const sectionTitle = document.querySelector(".section-title");
         sectionTitle.textContent = "";
     activeCardData = payload;
+    
     let i=0;
     while (i<payload.length) {
     const demoCard = document.createElement("div");
