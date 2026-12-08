@@ -39,8 +39,11 @@ searchButton.addEventListener("click",async (event)=>{
     }
 });
 
+// #region authentication-login/register
+
 authentication.addEventListener("click", (event)=>{
-    descriptionDialog.replaceChildren();
+    const wrapper = document.querySelector(".wrapper-descriptiondialog");
+    wrapper.replaceChildren();
     const descriptionTitle = document.createElement("h2");
     const description = document.createElement("p");
     descriptionTitle.textContent=`${
@@ -53,10 +56,12 @@ authentication.addEventListener("click", (event)=>{
         ?"Login"
         :"Register"
     } feature may be introduced in a future update as the project develops`;
-    descriptionDialog.appendChild(descriptionTitle);
-    descriptionDialog.appendChild(description);
+    wrapper.appendChild(descriptionTitle);
+    wrapper.appendChild(description);
     descriptionDialog.showModal();
 });
+
+// #endregion
 
 detailsClose.forEach((closeButton)=>{
     closeButton.addEventListener("click", (event)=>{
