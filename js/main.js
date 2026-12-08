@@ -23,6 +23,7 @@ togglePeople.addEventListener("click",(event)=>{
 });
 // #endregion
 
+// #region searchButton
 searchButton.addEventListener("click",async (event)=>{
     event.preventDefault();
     let url = `https://api.tvmaze.com/search/shows?q=${searchBox.value}`;
@@ -39,6 +40,8 @@ searchButton.addEventListener("click",async (event)=>{
         }
     }
 });
+
+// #endregion
 
 // #region footerItems - about/contact
 
@@ -62,6 +65,7 @@ footerItems.addEventListener("click", (event)=>{
 });
 
 // #endregion
+
 // #region authentication-login/register
 authentication.addEventListener("click", (event)=>{
     const wrapper = document.querySelector(".wrapper-descriptiondialog");
@@ -86,11 +90,17 @@ authentication.addEventListener("click", (event)=>{
 
 // #endregion
 
+// #region closeButton-dialogs
+
 detailsClose.forEach((closeButton)=>{
     closeButton.addEventListener("click", (event)=>{
     event.target.closest("dialog").close();
     });
 });
+
+//#endregion
+
+// #region fetchFunction
 
 async function fetchData(link, caller) {
     try {
@@ -117,6 +127,12 @@ async function fetchData(link, caller) {
         return "fetch-failed";
     }
 }
+
+// #endregion
+
+// #region payloadPopulation
+
+    // #region showCard-population
 
 function displayShows(payload, searchString) {
     const displaySectionContainer=document.querySelector("#display-section-container");
@@ -236,6 +252,10 @@ function displayShows(payload, searchString) {
     displaySectionContainer.scrollIntoView({behavior: "smooth", block: "start"});
 }
 
+//#endregion
+
+    //#region  peopleCard-population
+
 function displayPeople (payload, searchString) {
     const displaySectionContainer=document.querySelector("#display-section-container");
     const displaySection = document.querySelector(".display-section");
@@ -277,6 +297,11 @@ function displayPeople (payload, searchString) {
     displaySectionContainer.focus({preventScroll: true});
     displaySectionContainer.scrollIntoView({behavior: "smooth", block: "start"});
 }
+    //#endregion
+
+// #endregion
+
+// #region parse-summaryText
 
 function parse(text) {
     if (text==null||text=="") return " N/A";
@@ -285,6 +310,10 @@ function parse(text) {
     parseFromString(text,"text/html");
     return parsedDocument.body.textContent.trim();
 }
+
+// #endregion
+
+// #region showDialog
 
 function displayShowDialog(demoCard) {
     const details = document.querySelector("#show-details-dialog");
@@ -334,7 +363,8 @@ function displayShowDialog(demoCard) {
     }`;
     name.textContent = `${showdata.show.name}`;
     summaryText.textContent = `${parse(showdata.show.summary)}`;
-    // #region genre-loop | null-handle        
+
+      // #region genre-loop | null-handle        
     let i=0;
     while(i<showdata.show.genres.length) {
         const div = document.createElement("div");
@@ -345,6 +375,7 @@ function displayShowDialog(demoCard) {
     }
     if(i===0) genreBox.textContent="N/A";
     // #endregion
+    
     showStatus.textContent=showdata.show.status;
     showPremiere.textContent=showdata.show.premiered;
     showdata.show.premiered===null
@@ -363,8 +394,10 @@ function displayShowDialog(demoCard) {
         showNetwork.textContent=`${showdata.show.network.name}`;
     }
 
-    //#region castRecord-gen_asyncfunction
-    //wip-log_2026-11-28_10:03
+       // #region castRecord-gen_asyncfunction
+
+       //wip-log_2026-11-28_10:03
+
     (async (url)=>{
         const castData = await fetchData(url, "sub");
         if (castData !== "fetch-failed") {
@@ -392,10 +425,16 @@ function displayShowDialog(demoCard) {
             castList.appendChild(castRecord);
         }
     })(urlShowCast);
-    //#endregion
+
+        //#endregion
+
     details.showModal();
     imgBox.focus();
 }
+
+// #endregion
+
+// #region peopleDialog
 
 function displayPeopleDialog(demoCard) {
     const details = document.querySelector("#people-details-dialog");
@@ -437,7 +476,7 @@ function displayPeopleDialog(demoCard) {
     ?country.textContent=`Country: ${peopleData.person.country.name}`
     :country.textContent="Country: N/A";
 
-    //#region castcreditrecords-gen_asyncfunction
+        //#region castcreditrecords-gen_asyncfunction
     (async (url)=>{
         const castCreditData = await fetchData(url, "sub");
         if (castCreditData !== "fetch-failed") {
@@ -465,10 +504,12 @@ function displayPeopleDialog(demoCard) {
             castCreditsList.appendChild(castCreditRecord);
         }
     })(urlPeopleCastCredits);
-    //#endregion
+        //#endregion
 
     console.log(peopleData);
     details.showModal();
     imgBox.focus();
 }
+
+// #endregion
 
