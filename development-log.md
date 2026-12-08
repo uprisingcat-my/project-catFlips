@@ -580,3 +580,7 @@
     - fix dialog stretching in certain tablet screens.
 
 <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+
+## 2026-12-08 16:28
+## wip-log
+    - [ ] 16:29 - attempt at adding dialog boxes.
