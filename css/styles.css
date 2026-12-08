@@ -2,7 +2,7 @@
     scrollbar-width: thin;
     scrollbar-color: #827a99 #1f2038;
 }
-/* bg#1f2038 hero#827a99 bg2#3D3266 */
+
 body {
     display: flex;
     flex-direction: column;
@@ -20,6 +20,7 @@ header, footer {
 }
 
 /*#region-header-nav*/
+
 #header-nav {
     display: flex;
     width: 100%;
@@ -71,8 +72,11 @@ header, footer {
     color: #827a99;
     font-size: 24px;
 }
+
 /*#endregion*/
+
 /* #region-footer-nav */
+
 footer {
     box-sizing: border-box;
     justify-content: center;
@@ -105,6 +109,7 @@ footer :is(a, p) {
 
 /* #endregion */
 
+/* #region-hero-section */
 #hero-section {
     box-sizing: border-box;
     max-height: 640px;
@@ -123,9 +128,6 @@ footer :is(a, p) {
     flex: 1 0 720px;
 
     align-items: center;
-    /* commenting align items stretched the box, so does changing button heght as well as if button is merged with box/-check */
-    /* justify-content: center; */
-/* background-position assigned to left */
 }
 
 #search-section {
@@ -142,6 +144,29 @@ footer :is(a, p) {
     height: 50px;
     align-items: center;
     justify-content: center;
+}
+
+#search-box {
+    font-size: 20px;
+    padding: 12px 28px;
+    border-radius: 9999px 0 0 9999px;
+    border: 0;
+} 
+
+#search-box:focus {
+    outline: 2px solid #827a99;
+}
+
+#search-button {
+    font-size: 20px;
+    padding: 14px 24px 10px 24px;
+    border-radius: 0 9999px 9999px 0;
+    border: 0;
+    cursor: pointer;
+}
+
+#search-button:hover {
+    background-color: #dddddd;
 }
 
 .toggle-shows,.toggle-people {
@@ -161,6 +186,7 @@ footer :is(a, p) {
     border-bottom: solid white;
     font-weight: 700;
 }
+/* #endregion */
 
 @media (max-width:700px) {
     #search-section {
@@ -216,28 +242,7 @@ footer :is(a, p) {
     }
 }
 
-#search-box {
-    font-size: 20px;
-    padding: 12px 28px;
-    border-radius: 9999px 0 0 9999px;
-    border: 0;
-} 
-/* add width and try */
-#search-box:focus {
-    outline: 2px solid #827a99;
-}
-
-#search-button {
-    font-size: 20px;
-    padding: 14px 24px 10px 24px;
-    border-radius: 0 9999px 9999px 0;
-    border: 0;
-    cursor: pointer;
-}
-
-#search-button:hover {
-    background-color: #dddddd;
-}
+/* #region-display-section */
 
 #display-section-container {
     display: flex;
@@ -262,6 +267,10 @@ footer :is(a, p) {
     justify-content: center;
     background-color:#0B0B1B;
 }
+
+/* #endregion */
+
+/* show-details */
 
 #show-details-dialog {
     height: 70%;
@@ -437,10 +446,6 @@ footer :is(a, p) {
 .democard-peopledetails {
     max-height: 295px;
 }
-
-/* .details-box-peopledetails {
-    flex-grow: 1;
-} */
 
 .democard-peopledetails,
 .details-box-peopledetails,
