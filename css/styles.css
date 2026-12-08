@@ -461,6 +461,11 @@ footer :is(a, p) {
     border: 4px solid #827a99;
     color: white;
     background-color: #1f2038;
+    width: 70%;
+}
+
+.styled-description{
+    text-align: center;
 }
 
 dialog::backdrop{
