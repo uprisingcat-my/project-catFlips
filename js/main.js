@@ -40,12 +40,12 @@ searchButton.addEventListener("click",async (event)=>{
     }
 });
 
-// #region authentication-login/register
 // #region footerItems - about/contact
 
 footerItems.addEventListener("click", (event)=>{
     const wrapper = document.querySelector(".wrapper-descriptiondialog");
         wrapper.replaceChildren();
+        wrapper.classList.add("styled-description");
     const descriptionTitle = document.createElement("h2");
     const description = document.createElement("p");
     if (event.target.classList.contains("home")) return;
@@ -63,9 +63,11 @@ footerItems.addEventListener("click", (event)=>{
 });
 
 // #endregion
+// #region authentication-login/register
 authentication.addEventListener("click", (event)=>{
     const wrapper = document.querySelector(".wrapper-descriptiondialog");
-    wrapper.replaceChildren();
+        wrapper.replaceChildren();
+        wrapper.classList.remove("styled-description");
     const descriptionTitle = document.createElement("h2");
     const description = document.createElement("p");
     descriptionTitle.textContent=`${
