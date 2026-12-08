@@ -131,8 +131,7 @@ footer :is(a, p) {
 }
 
 #search-section {
-    padding-top: 300px;
-    margin: 0 15% 0 auto; 
+    margin: 300px 15% 0 auto; 
 }
 
 #search-tools {
@@ -151,6 +150,7 @@ footer :is(a, p) {
     padding: 12px 28px;
     border-radius: 9999px 0 0 9999px;
     border: 0;
+    flex-grow: 1;
 } 
 
 #search-box:focus {
