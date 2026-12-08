@@ -266,8 +266,6 @@ footer :is(a, p) {
 #show-details-dialog {
     height: 70%;
     width: 70%;
-    border: none;
-    background-color: #1f2038;
     align-items: center;
 }
 
@@ -282,6 +280,7 @@ footer :is(a, p) {
     display: flex;
     flex-direction: column;
     border: 8px solid #827a99;
+    background-color: #1f2038;
     font-family: 'Times New Roman', Times, serif;
 }
 
@@ -415,8 +414,6 @@ footer :is(a, p) {
 
 #people-details-dialog {
     height: 70%;
-    border: none;
-    background-color: #1f2038;
     align-items: center;
 }
 
@@ -458,6 +455,12 @@ footer :is(a, p) {
 #people-details-dialog :is(h1, h2, h3, p) {
     margin: 0;
     padding: 4px 0 0 4px;
+}
+
+#description-dialog {
+    border: 4px solid #827a99;
+    color: white;
+    background-color: #1f2038;
 }
 
 dialog::backdrop{
