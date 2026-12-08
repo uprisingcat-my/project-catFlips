@@ -215,6 +215,12 @@ footer :is(a, p) {
     }
 }
 
+@media (min-width:1280px) {
+    #search-box {
+        width: 25vw;
+    }
+}
+
 /* #region-display-section */
 
 #display-section-container {
