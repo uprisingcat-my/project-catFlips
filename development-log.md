@@ -586,3 +586,4 @@
     - [ ] 16:29 - attempt at adding dialog boxes.
     - [ ] 18:24 - dialog box handling of missing authentication features are complete.
     - [ ] 19:44 - dialog box handling for footer items about/contact complete.
+    - [ ] 21:41 - tidying up a bit.
