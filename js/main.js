@@ -2,7 +2,8 @@ const searchButton = document.querySelector("#search-button");
 const searchBox = document.querySelector("#search-box");
 const toggleShows = document.querySelector(".toggle-shows");
 const togglePeople = document.querySelector(".toggle-people");
-const detailsDialog = document.querySelector("#details-dialog");
+const authentication = document.querySelector(".menu-items-nav");
+const descriptionDialog = document.querySelector("#description-dialog");
 const detailsClose = document.querySelectorAll(".details-close");
 let activeCardData = [];
 
@@ -36,6 +37,25 @@ searchButton.addEventListener("click",async (event)=>{
             displayShows(data, searchBox.value);
         }
     }
+});
+
+authentication.addEventListener("click", (event)=>{
+    descriptionDialog.replaceChildren();
+    const descriptionTitle = document.createElement("h2");
+    const description = document.createElement("p");
+    descriptionTitle.textContent=`${
+        event.target.classList.contains("login")===true
+        ?"Login"
+        :"Register"
+    } functionality is unavailable.`;
+    description.textContent = `${
+        event.target.classList.contains("login")===true
+        ?"Login"
+        :"Register"
+    } feature may be introduced in a future update as the project develops`;
+    descriptionDialog.appendChild(descriptionTitle);
+    descriptionDialog.appendChild(description);
+    descriptionDialog.showModal();
 });
 
 detailsClose.forEach((closeButton)=>{
