@@ -82,7 +82,7 @@ footer {
     color: #827a99;
 }
 
-footer a {
+footer :is(a, p) {
     color: #827a99;
     cursor: pointer;
 }
