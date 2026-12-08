@@ -55,7 +55,7 @@ authentication.addEventListener("click", (event)=>{
         event.target.classList.contains("login")===true
         ?"Login"
         :"Register"
-    } feature may be introduced in a future update as the project develops`;
+    } feature may be introduced in a future update as the project develops.`;
     wrapper.appendChild(descriptionTitle);
     wrapper.appendChild(description);
     descriptionDialog.showModal();
