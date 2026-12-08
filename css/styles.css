@@ -115,7 +115,7 @@ footer :is(a, p) {
 
     display: flex;
 
-    background-image:url(../imgs/hero-suggestion-v1.2.png);
+    background-image:url(../imgs/hero-image.png);
     background-position: left;
     background-size: cover;
     background-repeat: no-repeat;
