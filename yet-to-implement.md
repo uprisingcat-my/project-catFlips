@@ -82,7 +82,7 @@
     - implement fetch error handling. #
     - fix details dialog stretching issue in tablet interfaces. #
     - add dialog boxes for about and contact in footer. #
-    - add searchbox stretch with flex.
+    - add searchbox stretch with flex.*done using vw. # 
     - add more padding for details in dialogs.
     
 
@@ -118,4 +118,5 @@
     - fix details dialog stretching issue in tablet interfaces.
     - focus the screen on imagebox of dialogs.
     - add dialog boxes for about and contact in footer.
+    - add searchbox stretch with flex.*done using vw.
 </del>
