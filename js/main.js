@@ -45,17 +45,16 @@ searchButton.addEventListener("click",async (event)=>{
 footerItems.addEventListener("click", (event)=>{
     const wrapper = document.querySelector(".wrapper-descriptiondialog");
         wrapper.replaceChildren();
-        wrapper.classList.add("styled-description");
+    descriptionDialog.classList.add("styled-description");
     const descriptionTitle = document.createElement("h2");
     const description = document.createElement("p");
-    if (event.target.classList.contains("home")) return;
     if (event.target.classList.contains("about")) {
         descriptionTitle.textContent = "catFlips";
         description.textContent = "CatFlips is a minimalist TV show discovery platform that makes finding your next show simple and enjoyable. Explore television content through a clean, straightforward interface without unnecessary distractions. Show information is sourced from the TVMaze API.";
-    } else {
+    } else if (event.target.classList.contains("contact")) {
         descriptionTitle.textContent = "Get in Touch";
         description.textContent = "CatFlips is an independent web development project currently under development.A dedicated contact channel may be introduced in the future.";
-    }
+    } else return;
     wrapper.appendChild(descriptionTitle);
     wrapper.appendChild(description);
 
@@ -67,7 +66,7 @@ footerItems.addEventListener("click", (event)=>{
 authentication.addEventListener("click", (event)=>{
     const wrapper = document.querySelector(".wrapper-descriptiondialog");
         wrapper.replaceChildren();
-        wrapper.classList.remove("styled-description");
+    descriptionDialog.classList.remove("styled-description");
     const descriptionTitle = document.createElement("h2");
     const description = document.createElement("p");
     descriptionTitle.textContent=`${
