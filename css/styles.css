@@ -215,33 +215,6 @@ footer :is(a, p) {
     }
 }
 
-@media (max-width:881px) {
-    #show-details-dialog :is(
-    .democard-showdetails,
-    .summary-box-showdetails,
-    .status-box-showdetails,
-    .cast-box-showdetails ) {
-        flex: 1 1 375px;
-    }
-    #show-details-dialog :is(
-    .summary-box-showdetails
-    ,.summary-text) {
-    height: auto;
-    }
-}
-
-@media (min-width:600px) {
-    #people-details-dialog {
-        min-width: 600px;
-    }
-}
-
-@media (max-width:600px) {
-    #people-details-dialog {
-        width: 85%;
-    }
-}
-
 /* #region-display-section */
 
 #display-section-container {
@@ -271,6 +244,21 @@ footer :is(a, p) {
 /* #endregion */
 
 /* show-details */
+
+@media (max-width:881px) {
+    #show-details-dialog :is(
+    .democard-showdetails,
+    .summary-box-showdetails,
+    .status-box-showdetails,
+    .cast-box-showdetails ) {
+        flex: 1 1 375px;
+    }
+    #show-details-dialog :is(
+    .summary-box-showdetails
+    ,.summary-text) {
+    height: auto;
+    }
+}
 
 #show-details-dialog {
     height: 70%;
@@ -420,6 +408,18 @@ footer :is(a, p) {
 }
 
 /* peopledetails */
+
+@media (min-width:600px) {
+    #people-details-dialog {
+        width: 600px;
+    }
+}
+
+@media (max-width:600px) {
+    #people-details-dialog {
+        width: 85%;
+    }
+}
 
 #people-details-dialog {
     height: 70%;
