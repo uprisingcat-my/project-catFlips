@@ -84,7 +84,7 @@
     - further runderstood how js allow storing references to objects, functions, arrays in variables and learned doms are also objects. also learned that document.querySelector actually refer to dom objects letting them to be stored in variables if necessary.
     - learned innerHTML aren't inherently bad, but should be used responsibly not to create security vulnerablities.
 
-    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
 ## 2026-11-12 14:47
 ## wip-log
@@ -96,7 +96,7 @@
 ## Outcome  
     - progress the assignment of DOM manipulation.
 
-    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
 ## 2026-11-13 07:35
 ## wip-log
@@ -109,7 +109,7 @@
 ## Outcome
     - progress the assignment of dom manipulation.
 
-    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
 ## 2026-11-14 17:13
 ## wip-log
@@ -121,7 +121,7 @@
 ## Outcome
     - complete dom manipulation assignment.
 
-    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
 ## 2026-11-15 09:21
 ## wip-log
@@ -137,7 +137,7 @@
 ## Outcome
     - Progressed upto asynchronous functions.
 
-        <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
 ## 2026-11-16 10:41
 ## wip-log
@@ -158,7 +158,7 @@
 ## Outcome
     - Completed just enough lessons to close the skill gap and progress with the prject building.
 
-    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
 ## 2026-11-17 16:30
 ## wip-log
@@ -208,7 +208,7 @@
 ## Outcome
     - a design approach and a structure was decided.
 
-    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
 ## 2026-11-18 20:31
 ## wip-log
@@ -219,7 +219,7 @@
 ## Outcome
     - designed basic wireframes for basic functionality and discovered the position: property.
 
-    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
 ## 2026-11-19 13:31
 ## wip-log
@@ -231,7 +231,7 @@
 ## Outcome
     - progressed design stage with skeleton design and basic css tyiling and dummy gen of results using js.
 
-    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
 ## 2026-11-20 09:30
 ## wip-log
@@ -270,7 +270,7 @@
 ## Outcome
     - designed the page to have minial amount of functionality expected.
 
-    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
 ## 2026-11-21 10:50
 ## wip-log
@@ -298,7 +298,7 @@
 ## Outcome
     - solved missing image issue, made a function to fetch actor data, added titles and air dates in show search results.
 
-    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
     
 ## 2026-11-22 11:32
 ## wip-log
@@ -318,7 +318,7 @@
     - list down the features to be added to track them properly.
     - design was made more sophisticated.
 
-    <p style="text-align: center; color: #888;">◆    ◆    ◆</p>
+<p style="text-align: center; color: #888;">◆    ◆    ◆</p>
 
 ## 2026-11-23 10:01
 ## wip-log
@@ -587,3 +587,4 @@
     - [ ] 18:24 - dialog box handling of missing authentication features are complete.
     - [ ] 19:44 - dialog box handling for footer items about/contact complete.
     - [ ] 21:41 - tidying up a bit.
+    - [ ] 23:01 - add searchbox stretching.
