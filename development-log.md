@@ -588,3 +588,9 @@
     - [ ] 19:44 - dialog box handling for footer items about/contact complete.
     - [ ] 21:41 - tidying up a bit.
     - [ ] 23:01 - add searchbox stretching.
+
+## Outcome
+    - added missing dialog boxes.
+    - reorganised and singnificantly improved the readability of codes.
+    - search box stretching was successfully implemented for screen widhts above 1280px.
+    - went through entire js code in preparation for presentation. (css and html should be reviewed soon).
